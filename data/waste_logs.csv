@@ -1,0 +1,1201 @@
+date,time_slot,item_name,plate_colour,plate_price,quantity_wasted,waste_value,reason
+2026-01-10,Afternoon,Miso brownie,Purple,5.5,2,11.0,Expired
+2025-12-17,Evening,Sesame cucumber,Green,3.5,5,17.5,Damaged
+2025-12-25,Afternoon,Soft shell crab roll,Yellow,8.5,4,34.0,Damaged
+2026-01-01,Morning,Miso brownie,Purple,5.5,2,11.0,Expired
+2025-11-20,Evening,BBQ bulgogi roll,Purple,5.5,4,22.0,Damaged
+2025-10-27,Evening,Spicy Chicken Katsu,Purple,5.5,2,11.0,Damaged
+2025-11-18,Evening,Sesame cucumber,Green,3.5,4,14.0,Expired
+2025-12-25,Evening,Karaage kimbap,Orange,6.0,3,18.0,Damaged
+2025-12-10,Afternoon,Yasai,Purple,5.5,1,5.5,Expired
+2025-11-10,Afternoon,Soft shell crab roll,Yellow,8.5,1,8.5,Overproduction
+2025-11-14,Evening,Monster Maki,Pink,6.5,5,32.5,Overproduction
+2025-11-24,Afternoon,Kimchi Kimbap,Blue,4.5,1,4.5,Damaged
+2026-01-05,Morning,YO!,Orange,6.0,1,6.0,Expired
+2026-01-14,Evening,Mushroom kimbap,Purple,5.5,3,16.5,Expired
+2025-10-30,Evening,Onigiri,Purple,5.5,2,11.0,Expired
+2025-12-18,Afternoon,Kaiso Seaweed Salad,Blue,4.5,3,13.5,Overproduction
+2026-01-18,Afternoon,Popcorn Prawn Roll,Pink,6.5,3,19.5,Expired
+2025-12-27,Evening,Chocolate mochi,Purple,5.5,5,27.5,Expired
+2026-01-06,Morning,Salmon,Blue,4.5,2,9.0,Damaged
+2026-01-10,Evening,Nigiri,Purple,5.5,2,11.0,Damaged
+2025-12-28,Evening,BBQ bulgogi roll,Purple,5.5,5,27.5,Damaged
+2025-12-10,Afternoon,Salmon,Blue,4.5,3,13.5,Expired
+2026-01-01,Afternoon,Kimchi Kimbap,Blue,4.5,1,4.5,Expired
+2025-10-31,Morning,Miso brownie,Purple,5.5,1,5.5,Expired
+2026-01-09,Evening,Salmon Dragon,Pink,6.5,2,13.0,Overproduction
+2025-12-13,Evening,Scallop nigiri,Yellow,8.5,4,34.0,Damaged
+2025-12-25,Afternoon,Karaage kimbap,Orange,6.0,2,12.0,Overproduction
+2025-11-06,Afternoon,Dynamite,Pink,6.5,3,19.5,Expired
+2025-12-26,Evening,Avocado,Green,3.5,2,7.0,Expired
+2025-12-09,Evening,Chicken Katsu Sushi Sandwich,Grey,7.5,3,22.5,Damaged
+2025-11-01,Morning,Monster Maki,Pink,6.5,2,13.0,Expired
+2025-12-06,Morning,Veggie Volcano,Pink,6.5,1,6.5,Overproduction
+2025-12-27,Evening,YO!,Orange,6.0,4,24.0,Damaged
+2025-12-08,Morning,Sesame cucumber,Green,3.5,2,7.0,Overproduction
+2025-10-25,Morning,YO!,Orange,6.0,2,12.0,Expired
+2025-12-17,Evening,Soft shell crab roll,Yellow,8.5,4,34.0,Expired
+2025-12-15,Evening,Cotton candy cheesecake,Pink,6.5,5,32.5,Damaged
+2025-11-02,Afternoon,Nigiri n maki mix,Purple,5.5,3,16.5,Overproduction
+2025-12-09,Afternoon,Soft shell crab roll,Yellow,8.5,2,17.0,Overproduction
+2025-11-10,Evening,Scallop nigiri,Yellow,8.5,2,17.0,Damaged
+2026-01-17,Morning,Tuna,Blue,4.5,2,9.0,Damaged
+2025-12-04,Evening,Popcorn Prawn Roll,Pink,6.5,2,13.0,Overproduction
+2025-11-29,Evening,Avocado,Green,3.5,4,14.0,Overproduction
+2025-11-20,Evening,Dynamite,Pink,6.5,5,32.5,Expired
+2025-11-16,Afternoon,Scallop roll,Pink,6.5,1,6.5,Overproduction
+2025-12-20,Evening,Karaage kimbap,Orange,6.0,4,24.0,Damaged
+2025-11-18,Afternoon,Scallop nigiri,Yellow,8.5,2,17.0,Overproduction
+2025-12-10,Evening,Raspberry puff,Pink,6.5,4,26.0,Damaged
+2025-12-19,Morning,Popcorn Prawn Roll,Pink,6.5,2,13.0,Expired
+2025-11-25,Evening,Veggie Volcano,Pink,6.5,4,26.0,Overproduction
+2025-10-29,Evening,Sesame cucumber,Green,3.5,4,14.0,Damaged
+2025-11-06,Evening,Tuna,Blue,4.5,4,18.0,Overproduction
+2025-11-09,Evening,Salmon Dragon,Pink,6.5,3,19.5,Damaged
+2026-01-18,Evening,Karaage kimbap,Orange,6.0,5,30.0,Damaged
+2025-10-31,Morning,Hoisin Duck,Orange,6.0,1,6.0,Damaged
+2025-11-12,Evening,Nigiri n maki mix,Purple,5.5,4,22.0,Overproduction
+2025-12-29,Afternoon,Monster Maki,Pink,6.5,1,6.5,Damaged
+2026-01-10,Morning,Veggie Volcano,Pink,6.5,2,13.0,Expired
+2026-01-14,Morning,Monster Maki,Pink,6.5,2,13.0,Damaged
+2025-11-22,Afternoon,Tuna,Blue,4.5,4,18.0,Expired
+2026-01-05,Evening,Scallop nigiri,Yellow,8.5,2,17.0,Expired
+2025-10-24,Afternoon,Yasai,Purple,5.5,4,22.0,Damaged
+2025-10-29,Evening,Yasai,Purple,5.5,5,27.5,Overproduction
+2026-01-03,Evening,Nigiri n maki mix,Purple,5.5,2,11.0,Expired
+2025-11-09,Afternoon,Chicken Katsu Sushi Sandwich,Grey,7.5,2,15.0,Overproduction
+2025-10-24,Afternoon,Mushroom kimbap,Purple,5.5,1,5.5,Expired
+2025-12-24,Evening,Avocado,Green,3.5,3,10.5,Damaged
+2025-11-12,Afternoon,Soft shell crab roll,Yellow,8.5,4,34.0,Overproduction
+2025-11-12,Afternoon,Nigiri n maki mix,Purple,5.5,3,16.5,Damaged
+2026-01-08,Evening,Tuna non-stop,Yellow,8.5,2,17.0,Damaged
+2025-11-23,Evening,Classic Edamame,Green,3.5,4,14.0,Expired
+2025-12-11,Evening,BBQ bulgogi roll,Purple,5.5,2,11.0,Overproduction
+2026-01-02,Evening,Crunchy California,Purple,5.5,5,27.5,Overproduction
+2025-11-29,Morning,Chicken Katsu Sushi Sandwich,Grey,7.5,1,7.5,Expired
+2025-11-24,Afternoon,Tuna non-stop,Yellow,8.5,4,34.0,Overproduction
+2025-12-14,Afternoon,Avocado,Green,3.5,4,14.0,Damaged
+2025-11-19,Afternoon,Miso brownie,Purple,5.5,1,5.5,Overproduction
+2025-11-30,Morning,Salmon Dragon,Pink,6.5,2,13.0,Overproduction
+2026-01-11,Morning,Soft shell crab roll,Yellow,8.5,1,8.5,Overproduction
+2025-10-25,Evening,Veggie Volcano,Pink,6.5,5,32.5,Expired
+2026-01-20,Evening,Chicken Katsu Sushi Sandwich,Grey,7.5,2,15.0,Overproduction
+2025-11-07,Evening,Miso brownie,Purple,5.5,4,22.0,Damaged
+2025-12-25,Evening,Soft shell crab roll,Yellow,8.5,2,17.0,Overproduction
+2026-01-20,Afternoon,Miso brownie,Purple,5.5,4,22.0,Damaged
+2025-12-20,Morning,Avocado,Green,3.5,2,7.0,Expired
+2026-01-04,Evening,Raspberry puff,Pink,6.5,4,26.0,Expired
+2025-12-21,Evening,Scallop roll,Pink,6.5,5,32.5,Expired
+2025-10-28,Evening,Sesame cucumber,Green,3.5,2,7.0,Expired
+2025-12-08,Evening,Miso brownie,Purple,5.5,4,22.0,Damaged
+2025-10-30,Evening,Monster Maki,Pink,6.5,2,13.0,Expired
+2025-12-25,Evening,Popcorn Prawn Roll,Pink,6.5,2,13.0,Damaged
+2025-11-13,Evening,Popcorn Prawn Roll,Pink,6.5,3,19.5,Damaged
+2025-12-15,Afternoon,Spicy Chicken Katsu,Purple,5.5,1,5.5,Expired
+2025-11-21,Evening,Raspberry puff,Pink,6.5,4,26.0,Damaged
+2026-01-13,Afternoon,Sesame cucumber,Green,3.5,2,7.0,Damaged
+2025-12-16,Evening,YO!,Orange,6.0,5,30.0,Damaged
+2025-11-07,Evening,Raspberry puff,Pink,6.5,2,13.0,Damaged
+2025-11-13,Evening,Kimchi Chicken,Orange,6.0,2,12.0,Damaged
+2025-12-03,Evening,Strawberry Cheesecake,Purple,5.5,4,22.0,Damaged
+2026-01-16,Morning,Raspberry puff,Pink,6.5,1,6.5,Overproduction
+2025-12-11,Afternoon,Tuna non-stop,Yellow,8.5,4,34.0,Overproduction
+2025-12-07,Evening,Yasai,Purple,5.5,2,11.0,Overproduction
+2025-11-16,Afternoon,Dorayaki Pancakes,Purple,5.5,3,16.5,Expired
+2025-12-04,Evening,Classic Edamame,Green,3.5,4,14.0,Overproduction
+2025-11-02,Afternoon,Hoisin Duck,Orange,6.0,2,12.0,Expired
+2025-10-26,Evening,Dorayaki Pancakes,Purple,5.5,4,22.0,Overproduction
+2025-12-01,Afternoon,Nigiri n maki mix,Purple,5.5,2,11.0,Expired
+2026-01-10,Evening,Avocado,Green,3.5,3,10.5,Damaged
+2025-12-24,Afternoon,Kimchi Chicken,Orange,6.0,3,18.0,Expired
+2025-12-27,Evening,Scallop nigiri,Yellow,8.5,5,42.5,Damaged
+2025-11-18,Evening,Soft shell crab roll,Yellow,8.5,3,25.5,Expired
+2025-11-18,Afternoon,Kaiso Seaweed Salad,Blue,4.5,2,9.0,Damaged
+2025-12-13,Afternoon,Chocolate mochi,Purple,5.5,2,11.0,Expired
+2025-11-11,Morning,Crunchy California,Purple,5.5,2,11.0,Expired
+2026-01-16,Afternoon,Nigiri n maki mix,Purple,5.5,3,16.5,Overproduction
+2025-11-25,Evening,Tuna non-stop,Yellow,8.5,5,42.5,Expired
+2025-12-28,Evening,Scallop roll,Pink,6.5,5,32.5,Expired
+2025-11-27,Evening,Salmon,Blue,4.5,3,13.5,Expired
+2025-12-17,Evening,Yasai,Purple,5.5,5,27.5,Expired
+2025-11-10,Evening,Spicy Chicken Katsu,Purple,5.5,2,11.0,Damaged
+2025-11-21,Evening,Mushroom kimbap,Purple,5.5,4,22.0,Expired
+2025-11-09,Evening,Salmon top hits,Yellow,8.5,5,42.5,Overproduction
+2025-11-17,Evening,Kimchi Chicken,Orange,6.0,5,30.0,Overproduction
+2025-11-03,Morning,Monster Maki,Pink,6.5,2,13.0,Expired
+2025-12-02,Evening,Strawberry Cheesecake,Purple,5.5,2,11.0,Overproduction
+2025-12-31,Evening,Karaage kimbap,Orange,6.0,4,24.0,Damaged
+2025-11-08,Evening,Salmon top hits,Yellow,8.5,3,25.5,Damaged
+2025-11-09,Evening,Hoisin Duck,Orange,6.0,3,18.0,Damaged
+2025-12-08,Afternoon,Onigiri,Purple,5.5,2,11.0,Expired
+2025-12-01,Evening,BBQ bulgogi roll,Purple,5.5,2,11.0,Expired
+2025-12-29,Evening,Nigiri n maki mix,Purple,5.5,5,27.5,Overproduction
+2025-11-28,Evening,Dorayaki Pancakes,Purple,5.5,5,27.5,Damaged
+2025-11-18,Evening,Spicy Chicken Katsu,Purple,5.5,2,11.0,Damaged
+2025-12-01,Afternoon,Scallop nigiri,Yellow,8.5,2,17.0,Damaged
+2025-11-10,Afternoon,Strawberry Cheesecake,Purple,5.5,3,16.5,Damaged
+2025-11-16,Afternoon,BBQ bulgogi roll,Purple,5.5,3,16.5,Damaged
+2025-10-31,Evening,Yasai,Purple,5.5,3,16.5,Expired
+2025-12-17,Afternoon,Popcorn Prawn Roll,Pink,6.5,4,26.0,Overproduction
+2025-12-26,Evening,Salmon top hits,Yellow,8.5,5,42.5,Damaged
+2025-11-06,Evening,Nigiri,Purple,5.5,2,11.0,Damaged
+2025-12-21,Evening,Veggie,Blue,4.5,2,9.0,Overproduction
+2026-01-14,Evening,Kaiso Seaweed Salad,Blue,4.5,5,22.5,Expired
+2026-01-14,Evening,Tuna non-stop,Yellow,8.5,3,25.5,Overproduction
+2025-12-23,Evening,Salmon top hits,Yellow,8.5,3,25.5,Damaged
+2026-01-14,Evening,Miso brownie,Purple,5.5,4,22.0,Overproduction
+2026-01-13,Evening,Mushroom kimbap,Purple,5.5,5,27.5,Overproduction
+2025-12-19,Morning,Dorayaki Pancakes,Purple,5.5,2,11.0,Overproduction
+2025-12-04,Evening,Raspberry puff,Pink,6.5,2,13.0,Damaged
+2025-12-03,Evening,Sesame cucumber,Green,3.5,4,14.0,Overproduction
+2026-01-16,Evening,Avocado,Green,3.5,3,10.5,Overproduction
+2025-11-12,Afternoon,Kimchi Chicken,Orange,6.0,2,12.0,Overproduction
+2025-12-15,Evening,Salmon,Blue,4.5,4,18.0,Damaged
+2025-12-16,Evening,Veggie Volcano,Pink,6.5,3,19.5,Expired
+2025-11-26,Evening,Dynamite,Pink,6.5,5,32.5,Overproduction
+2025-10-30,Evening,Miso brownie,Purple,5.5,2,11.0,Expired
+2025-12-10,Afternoon,Nigiri n maki mix,Purple,5.5,2,11.0,Overproduction
+2025-11-05,Evening,Avocado,Green,3.5,3,10.5,Damaged
+2025-10-25,Afternoon,Raspberry puff,Pink,6.5,2,13.0,Expired
+2026-01-08,Afternoon,Salmon top hits,Yellow,8.5,4,34.0,Expired
+2025-12-07,Morning,Spicy Chicken Katsu,Purple,5.5,1,5.5,Overproduction
+2025-12-21,Evening,Salmon,Blue,4.5,2,9.0,Damaged
+2025-11-04,Afternoon,Veggie,Blue,4.5,1,4.5,Overproduction
+2025-12-03,Afternoon,Popcorn Prawn Roll,Pink,6.5,1,6.5,Damaged
+2025-11-06,Afternoon,Dorayaki Pancakes,Purple,5.5,4,22.0,Damaged
+2025-12-26,Afternoon,Veggie,Blue,4.5,3,13.5,Damaged
+2026-01-11,Afternoon,Chocolate mochi,Purple,5.5,3,16.5,Expired
+2026-01-10,Evening,Kimchi Chicken,Orange,6.0,5,30.0,Overproduction
+2025-11-02,Afternoon,Dynamite,Pink,6.5,2,13.0,Damaged
+2025-11-10,Afternoon,Miso brownie,Purple,5.5,4,22.0,Damaged
+2025-12-14,Afternoon,Spicy Chicken Katsu,Purple,5.5,3,16.5,Expired
+2025-11-25,Morning,Veggie Volcano,Pink,6.5,1,6.5,Expired
+2025-11-25,Afternoon,Kimchi Kimbap,Blue,4.5,3,13.5,Expired
+2025-11-07,Evening,Crunchy California,Purple,5.5,3,16.5,Damaged
+2025-10-28,Evening,Crunchy California,Purple,5.5,4,22.0,Damaged
+2025-12-26,Evening,Yasai,Purple,5.5,3,16.5,Overproduction
+2025-12-04,Morning,Yasai,Purple,5.5,1,5.5,Expired
+2025-12-08,Evening,Kaiso Seaweed Salad,Blue,4.5,3,13.5,Damaged
+2025-11-09,Evening,Dynamite,Pink,6.5,5,32.5,Damaged
+2025-12-02,Afternoon,Spicy Chicken Katsu,Purple,5.5,2,11.0,Overproduction
+2025-12-04,Evening,Veggie Volcano,Pink,6.5,2,13.0,Damaged
+2025-11-19,Afternoon,Classic Edamame,Green,3.5,3,10.5,Overproduction
+2026-01-16,Evening,Dynamite,Pink,6.5,5,32.5,Expired
+2025-11-19,Afternoon,Kaiso Seaweed Salad,Blue,4.5,3,13.5,Damaged
+2026-01-14,Afternoon,Kimchi Kimbap,Blue,4.5,3,13.5,Expired
+2025-11-08,Morning,Kimchi Chicken,Orange,6.0,1,6.0,Damaged
+2025-11-16,Evening,Popcorn Prawn Roll,Pink,6.5,3,19.5,Expired
+2025-10-25,Evening,Kimchi Chicken,Orange,6.0,5,30.0,Damaged
+2025-12-25,Evening,Onigiri,Purple,5.5,3,16.5,Expired
+2025-12-07,Evening,Hoisin Duck,Orange,6.0,2,12.0,Expired
+2026-01-01,Evening,Salmon Dragon,Pink,6.5,3,19.5,Expired
+2026-01-02,Afternoon,Yasai,Purple,5.5,4,22.0,Damaged
+2025-12-19,Afternoon,Karaage kimbap,Orange,6.0,2,12.0,Damaged
+2025-11-07,Evening,Classic Edamame,Green,3.5,4,14.0,Damaged
+2025-12-11,Evening,Popcorn Prawn Roll,Pink,6.5,2,13.0,Overproduction
+2025-11-04,Evening,Salmon Dragon,Pink,6.5,5,32.5,Damaged
+2025-12-31,Evening,Kimchi Kimbap,Blue,4.5,4,18.0,Overproduction
+2025-12-18,Afternoon,Miso brownie,Purple,5.5,1,5.5,Expired
+2025-12-10,Morning,Sesame cucumber,Green,3.5,1,3.5,Expired
+2025-12-23,Afternoon,YO!,Orange,6.0,1,6.0,Expired
+2026-01-04,Evening,Nigiri,Purple,5.5,4,22.0,Damaged
+2025-12-04,Morning,Avocado,Green,3.5,2,7.0,Damaged
+2025-11-04,Evening,Salmon top hits,Yellow,8.5,3,25.5,Overproduction
+2025-12-07,Afternoon,Popcorn Prawn Roll,Pink,6.5,3,19.5,Overproduction
+2025-12-20,Afternoon,Soft shell crab roll,Yellow,8.5,1,8.5,Expired
+2026-01-21,Afternoon,Tuna non-stop,Yellow,8.5,4,34.0,Damaged
+2026-01-03,Evening,Sesame cucumber,Green,3.5,4,14.0,Overproduction
+2025-12-04,Afternoon,Salmon top hits,Yellow,8.5,1,8.5,Damaged
+2025-12-16,Afternoon,Nigiri n maki mix,Purple,5.5,3,16.5,Damaged
+2025-12-05,Afternoon,Tuna non-stop,Yellow,8.5,4,34.0,Overproduction
+2025-12-14,Evening,Raspberry puff,Pink,6.5,4,26.0,Expired
+2025-12-19,Afternoon,Raspberry puff,Pink,6.5,2,13.0,Expired
+2025-11-13,Afternoon,Salmon top hits,Yellow,8.5,4,34.0,Damaged
+2025-12-11,Evening,Kimchi Kimbap,Blue,4.5,2,9.0,Expired
+2025-12-25,Morning,Strawberry Cheesecake,Purple,5.5,1,5.5,Expired
+2025-12-31,Evening,Karaage kimbap,Orange,6.0,3,18.0,Damaged
+2025-12-02,Morning,Nigiri n maki mix,Purple,5.5,2,11.0,Overproduction
+2025-11-29,Evening,Nigiri,Purple,5.5,4,22.0,Overproduction
+2025-10-31,Afternoon,Veggie,Blue,4.5,3,13.5,Expired
+2025-11-20,Evening,Karaage kimbap,Orange,6.0,3,18.0,Expired
+2025-12-07,Evening,BBQ bulgogi roll,Purple,5.5,5,27.5,Expired
+2025-12-15,Evening,Tuna non-stop,Yellow,8.5,3,25.5,Damaged
+2025-12-16,Afternoon,Scallop roll,Pink,6.5,3,19.5,Damaged
+2025-11-20,Afternoon,Crunchy California,Purple,5.5,3,16.5,Overproduction
+2025-11-16,Evening,Onigiri,Purple,5.5,5,27.5,Expired
+2026-01-04,Afternoon,BBQ bulgogi roll,Purple,5.5,2,11.0,Damaged
+2025-12-03,Morning,Chocolate mochi,Purple,5.5,2,11.0,Damaged
+2025-12-06,Evening,Scallop roll,Pink,6.5,4,26.0,Overproduction
+2025-12-10,Evening,Onigiri,Purple,5.5,5,27.5,Damaged
+2025-12-07,Evening,Nigiri n maki mix,Purple,5.5,5,27.5,Overproduction
+2025-10-24,Morning,Veggie Volcano,Pink,6.5,1,6.5,Expired
+2025-12-08,Evening,Yasai,Purple,5.5,2,11.0,Overproduction
+2025-12-15,Evening,Salmon,Blue,4.5,4,18.0,Damaged
+2025-11-24,Morning,Chicken Katsu Sushi Sandwich,Grey,7.5,1,7.5,Expired
+2025-12-22,Evening,Onigiri,Purple,5.5,5,27.5,Damaged
+2025-11-09,Evening,Scallop roll,Pink,6.5,4,26.0,Expired
+2025-11-08,Morning,Salmon,Blue,4.5,2,9.0,Overproduction
+2025-11-28,Evening,Kimchi Kimbap,Blue,4.5,3,13.5,Damaged
+2025-10-31,Evening,Tuna,Blue,4.5,2,9.0,Damaged
+2026-01-01,Morning,Chicken Katsu Sushi Sandwich,Grey,7.5,1,7.5,Damaged
+2025-11-22,Afternoon,Kaiso Seaweed Salad,Blue,4.5,2,9.0,Expired
+2025-12-04,Evening,Tuna non-stop,Yellow,8.5,3,25.5,Overproduction
+2025-11-27,Afternoon,Crunchy California,Purple,5.5,1,5.5,Damaged
+2025-12-15,Evening,Miso brownie,Purple,5.5,4,22.0,Damaged
+2025-12-02,Evening,Sesame cucumber,Green,3.5,4,14.0,Damaged
+2025-11-10,Evening,Tuna non-stop,Yellow,8.5,2,17.0,Overproduction
+2025-10-30,Evening,Veggie Volcano,Pink,6.5,2,13.0,Expired
+2025-11-09,Evening,Scallop nigiri,Yellow,8.5,2,17.0,Expired
+2025-12-25,Evening,Tuna,Blue,4.5,3,13.5,Overproduction
+2025-11-30,Evening,Soft shell crab roll,Yellow,8.5,2,17.0,Expired
+2025-11-12,Evening,Scallop nigiri,Yellow,8.5,5,42.5,Overproduction
+2025-12-30,Afternoon,Mushroom kimbap,Purple,5.5,3,16.5,Overproduction
+2025-12-11,Afternoon,Strawberry Cheesecake,Purple,5.5,2,11.0,Expired
+2025-11-04,Evening,Scallop roll,Pink,6.5,4,26.0,Overproduction
+2025-12-31,Evening,YO!,Orange,6.0,3,18.0,Expired
+2026-01-16,Afternoon,Classic Edamame,Green,3.5,1,3.5,Overproduction
+2025-12-17,Evening,Raspberry puff,Pink,6.5,4,26.0,Damaged
+2025-10-26,Afternoon,Tuna non-stop,Yellow,8.5,2,17.0,Damaged
+2025-12-05,Afternoon,Hoisin Duck,Orange,6.0,4,24.0,Damaged
+2025-10-27,Afternoon,Scallop roll,Pink,6.5,2,13.0,Overproduction
+2025-11-15,Afternoon,Kaiso Seaweed Salad,Blue,4.5,3,13.5,Expired
+2026-01-01,Afternoon,Chicken Katsu Sushi Sandwich,Grey,7.5,3,22.5,Overproduction
+2025-12-04,Evening,Soft shell crab roll,Yellow,8.5,3,25.5,Damaged
+2025-11-12,Evening,Tuna,Blue,4.5,3,13.5,Overproduction
+2025-11-23,Evening,Salmon top hits,Yellow,8.5,2,17.0,Expired
+2025-11-04,Afternoon,Tuna non-stop,Yellow,8.5,4,34.0,Overproduction
+2026-01-12,Evening,Scallop roll,Pink,6.5,2,13.0,Overproduction
+2025-11-03,Afternoon,Salmon top hits,Yellow,8.5,3,25.5,Damaged
+2026-01-22,Afternoon,Salmon top hits,Yellow,8.5,3,25.5,Expired
+2025-10-29,Afternoon,Spicy Chicken Katsu,Purple,5.5,3,16.5,Expired
+2026-01-20,Evening,Dynamite,Pink,6.5,3,19.5,Expired
+2026-01-02,Evening,YO!,Orange,6.0,2,12.0,Overproduction
+2025-11-18,Evening,Salmon,Blue,4.5,3,13.5,Overproduction
+2025-12-01,Morning,Raspberry puff,Pink,6.5,2,13.0,Damaged
+2026-01-07,Evening,Nigiri,Purple,5.5,2,11.0,Expired
+2025-10-28,Evening,Monster Maki,Pink,6.5,5,32.5,Expired
+2025-12-01,Morning,Avocado,Green,3.5,2,7.0,Expired
+2025-12-16,Afternoon,Nigiri,Purple,5.5,1,5.5,Damaged
+2025-10-26,Evening,Veggie,Blue,4.5,3,13.5,Overproduction
+2025-12-30,Evening,Popcorn Prawn Roll,Pink,6.5,4,26.0,Expired
+2025-11-19,Evening,Salmon,Blue,4.5,2,9.0,Overproduction
+2025-12-24,Afternoon,Veggie,Blue,4.5,4,18.0,Damaged
+2025-12-01,Morning,Spicy Chicken Katsu,Purple,5.5,1,5.5,Damaged
+2025-12-18,Evening,Onigiri,Purple,5.5,2,11.0,Overproduction
+2025-12-20,Evening,Soft shell crab roll,Yellow,8.5,3,25.5,Overproduction
+2025-12-03,Morning,Scallop roll,Pink,6.5,1,6.5,Expired
+2025-11-17,Evening,Scallop nigiri,Yellow,8.5,5,42.5,Expired
+2026-01-17,Afternoon,Scallop roll,Pink,6.5,3,19.5,Overproduction
+2026-01-21,Evening,Hoisin Duck,Orange,6.0,3,18.0,Expired
+2025-10-29,Evening,Kimchi Chicken,Orange,6.0,4,24.0,Damaged
+2025-12-26,Afternoon,Scallop roll,Pink,6.5,3,19.5,Overproduction
+2025-12-28,Morning,Avocado,Green,3.5,1,3.5,Overproduction
+2025-12-20,Afternoon,Scallop nigiri,Yellow,8.5,4,34.0,Expired
+2025-11-06,Evening,Veggie Volcano,Pink,6.5,5,32.5,Overproduction
+2025-11-09,Afternoon,Tuna non-stop,Yellow,8.5,2,17.0,Overproduction
+2026-01-08,Evening,Soft shell crab roll,Yellow,8.5,3,25.5,Overproduction
+2026-01-19,Morning,Avocado,Green,3.5,2,7.0,Damaged
+2026-01-14,Morning,YO!,Orange,6.0,1,6.0,Expired
+2025-11-29,Evening,Popcorn Prawn Roll,Pink,6.5,5,32.5,Damaged
+2026-01-07,Evening,Onigiri,Purple,5.5,5,27.5,Damaged
+2025-12-03,Evening,Cotton candy cheesecake,Pink,6.5,3,19.5,Damaged
+2025-11-14,Afternoon,Scallop nigiri,Yellow,8.5,1,8.5,Overproduction
+2025-11-29,Evening,Kimchi Kimbap,Blue,4.5,3,13.5,Expired
+2025-12-07,Evening,Karaage kimbap,Orange,6.0,5,30.0,Damaged
+2025-10-25,Evening,Miso brownie,Purple,5.5,2,11.0,Expired
+2025-11-15,Evening,Salmon top hits,Yellow,8.5,2,17.0,Expired
+2025-10-30,Afternoon,Yasai,Purple,5.5,3,16.5,Overproduction
+2026-01-12,Afternoon,Nigiri n maki mix,Purple,5.5,3,16.5,Damaged
+2026-01-10,Evening,Miso brownie,Purple,5.5,2,11.0,Overproduction
+2026-01-05,Afternoon,Salmon top hits,Yellow,8.5,1,8.5,Overproduction
+2026-01-09,Evening,Popcorn Prawn Roll,Pink,6.5,4,26.0,Damaged
+2025-11-27,Evening,Onigiri,Purple,5.5,2,11.0,Overproduction
+2025-12-10,Evening,Chocolate mochi,Purple,5.5,2,11.0,Overproduction
+2025-11-03,Afternoon,Chocolate mochi,Purple,5.5,4,22.0,Overproduction
+2025-11-02,Morning,Yasai,Purple,5.5,2,11.0,Damaged
+2026-01-09,Afternoon,Karaage kimbap,Orange,6.0,3,18.0,Damaged
+2025-12-01,Evening,Kaiso Seaweed Salad,Blue,4.5,5,22.5,Overproduction
+2026-01-19,Evening,Salmon,Blue,4.5,3,13.5,Expired
+2025-11-05,Afternoon,Avocado,Green,3.5,4,14.0,Damaged
+2025-11-24,Evening,Avocado,Green,3.5,4,14.0,Damaged
+2025-12-05,Evening,Salmon,Blue,4.5,2,9.0,Damaged
+2025-12-02,Evening,Onigiri,Purple,5.5,4,22.0,Damaged
+2025-12-16,Afternoon,Veggie Volcano,Pink,6.5,4,26.0,Overproduction
+2025-12-07,Evening,Scallop roll,Pink,6.5,3,19.5,Overproduction
+2025-11-13,Afternoon,Sesame cucumber,Green,3.5,2,7.0,Overproduction
+2026-01-22,Evening,Classic Edamame,Green,3.5,2,7.0,Overproduction
+2026-01-09,Evening,Yasai,Purple,5.5,2,11.0,Overproduction
+2025-11-26,Evening,Scallop nigiri,Yellow,8.5,5,42.5,Damaged
+2026-01-22,Evening,Karaage kimbap,Orange,6.0,5,30.0,Expired
+2026-01-04,Evening,Avocado,Green,3.5,2,7.0,Damaged
+2026-01-05,Afternoon,Salmon top hits,Yellow,8.5,2,17.0,Expired
+2025-11-18,Morning,Mushroom kimbap,Purple,5.5,2,11.0,Expired
+2025-10-28,Afternoon,Veggie,Blue,4.5,1,4.5,Overproduction
+2025-10-24,Evening,Nigiri,Purple,5.5,4,22.0,Damaged
+2026-01-15,Afternoon,Soft shell crab roll,Yellow,8.5,2,17.0,Damaged
+2025-11-01,Evening,Hoisin Duck,Orange,6.0,2,12.0,Overproduction
+2025-12-11,Evening,Popcorn Prawn Roll,Pink,6.5,3,19.5,Damaged
+2026-01-04,Evening,Kaiso Seaweed Salad,Blue,4.5,2,9.0,Damaged
+2025-11-08,Evening,Spicy Chicken Katsu,Purple,5.5,2,11.0,Expired
+2025-12-08,Afternoon,Popcorn Prawn Roll,Pink,6.5,3,19.5,Overproduction
+2025-11-01,Evening,Mushroom kimbap,Purple,5.5,5,27.5,Expired
+2025-12-12,Evening,Veggie Volcano,Pink,6.5,3,19.5,Damaged
+2025-12-06,Afternoon,Salmon,Blue,4.5,4,18.0,Expired
+2026-01-06,Evening,Avocado,Green,3.5,2,7.0,Damaged
+2025-12-06,Evening,Kaiso Seaweed Salad,Blue,4.5,5,22.5,Expired
+2026-01-14,Evening,Classic Edamame,Green,3.5,2,7.0,Overproduction
+2025-12-12,Evening,Crunchy California,Purple,5.5,4,22.0,Overproduction
+2025-11-27,Evening,Hoisin Duck,Orange,6.0,4,24.0,Overproduction
+2026-01-15,Afternoon,Tuna non-stop,Yellow,8.5,4,34.0,Damaged
+2026-01-17,Evening,Mushroom kimbap,Purple,5.5,3,16.5,Overproduction
+2025-10-30,Afternoon,Chicken Katsu Sushi Sandwich,Grey,7.5,4,30.0,Overproduction
+2025-11-12,Evening,Salmon Dragon,Pink,6.5,2,13.0,Expired
+2025-12-12,Afternoon,Nigiri n maki mix,Purple,5.5,4,22.0,Expired
+2026-01-02,Evening,Soft shell crab roll,Yellow,8.5,2,17.0,Expired
+2025-11-23,Evening,Popcorn Prawn Roll,Pink,6.5,2,13.0,Overproduction
+2025-10-27,Evening,Cotton candy cheesecake,Pink,6.5,3,19.5,Overproduction
+2025-11-15,Evening,Popcorn Prawn Roll,Pink,6.5,4,26.0,Expired
+2025-11-22,Afternoon,Dynamite,Pink,6.5,2,13.0,Damaged
+2025-12-23,Evening,Soft shell crab roll,Yellow,8.5,4,34.0,Overproduction
+2025-11-27,Morning,Scallop roll,Pink,6.5,1,6.5,Damaged
+2025-12-18,Evening,YO!,Orange,6.0,5,30.0,Overproduction
+2026-01-12,Evening,Hoisin Duck,Orange,6.0,2,12.0,Damaged
+2025-12-05,Afternoon,Kimchi Chicken,Orange,6.0,1,6.0,Expired
+2025-11-23,Evening,Soft shell crab roll,Yellow,8.5,3,25.5,Damaged
+2025-12-22,Morning,Dorayaki Pancakes,Purple,5.5,2,11.0,Expired
+2025-12-20,Evening,Kimchi Chicken,Orange,6.0,4,24.0,Overproduction
+2025-10-29,Afternoon,Spicy Chicken Katsu,Purple,5.5,3,16.5,Overproduction
+2026-01-16,Afternoon,Avocado,Green,3.5,2,7.0,Overproduction
+2025-12-09,Afternoon,Chocolate mochi,Purple,5.5,1,5.5,Damaged
+2025-12-01,Evening,Salmon,Blue,4.5,3,13.5,Expired
+2025-11-04,Evening,Dynamite,Pink,6.5,3,19.5,Expired
+2025-11-29,Evening,Kimchi Kimbap,Blue,4.5,2,9.0,Damaged
+2025-11-09,Afternoon,Kimchi Kimbap,Blue,4.5,1,4.5,Overproduction
+2026-01-01,Morning,Kimchi Kimbap,Blue,4.5,1,4.5,Expired
+2025-11-20,Afternoon,YO!,Orange,6.0,3,18.0,Damaged
+2025-11-12,Afternoon,Cotton candy cheesecake,Pink,6.5,4,26.0,Damaged
+2025-10-30,Morning,Crunchy California,Purple,5.5,1,5.5,Overproduction
+2026-01-15,Evening,Classic Edamame,Green,3.5,4,14.0,Damaged
+2025-10-29,Evening,Raspberry puff,Pink,6.5,4,26.0,Overproduction
+2025-12-19,Morning,Kimchi Kimbap,Blue,4.5,2,9.0,Expired
+2025-11-25,Evening,Strawberry Cheesecake,Purple,5.5,5,27.5,Overproduction
+2025-11-25,Afternoon,YO!,Orange,6.0,3,18.0,Overproduction
+2025-12-13,Evening,Classic Edamame,Green,3.5,4,14.0,Damaged
+2025-11-24,Morning,Popcorn Prawn Roll,Pink,6.5,1,6.5,Damaged
+2026-01-21,Morning,Onigiri,Purple,5.5,1,5.5,Damaged
+2025-11-06,Evening,Miso brownie,Purple,5.5,2,11.0,Overproduction
+2025-12-09,Evening,Monster Maki,Pink,6.5,2,13.0,Overproduction
+2025-11-04,Afternoon,Nigiri n maki mix,Purple,5.5,3,16.5,Overproduction
+2026-01-10,Evening,Kimchi Chicken,Orange,6.0,5,30.0,Expired
+2025-12-03,Evening,Spicy Chicken Katsu,Purple,5.5,5,27.5,Expired
+2025-12-30,Evening,Cotton candy cheesecake,Pink,6.5,5,32.5,Expired
+2025-11-27,Evening,Scallop roll,Pink,6.5,4,26.0,Overproduction
+2026-01-02,Evening,Karaage kimbap,Orange,6.0,4,24.0,Expired
+2026-01-05,Morning,Kimchi Kimbap,Blue,4.5,1,4.5,Overproduction
+2025-11-06,Afternoon,Classic Edamame,Green,3.5,2,7.0,Expired
+2025-11-30,Evening,Dynamite,Pink,6.5,4,26.0,Overproduction
+2026-01-01,Evening,Chocolate mochi,Purple,5.5,4,22.0,Damaged
+2025-12-07,Evening,Scallop nigiri,Yellow,8.5,3,25.5,Expired
+2025-10-24,Evening,Veggie Volcano,Pink,6.5,5,32.5,Expired
+2025-11-01,Evening,Tuna,Blue,4.5,4,18.0,Expired
+2025-11-21,Evening,Hoisin Duck,Orange,6.0,2,12.0,Damaged
+2025-11-14,Afternoon,Chocolate mochi,Purple,5.5,2,11.0,Damaged
+2025-12-30,Evening,Spicy Chicken Katsu,Purple,5.5,3,16.5,Damaged
+2025-11-25,Evening,Kaiso Seaweed Salad,Blue,4.5,5,22.5,Expired
+2025-12-21,Morning,Kimchi Kimbap,Blue,4.5,2,9.0,Expired
+2025-12-20,Afternoon,Veggie,Blue,4.5,3,13.5,Damaged
+2025-12-10,Evening,Dynamite,Pink,6.5,2,13.0,Damaged
+2025-12-17,Morning,Soft shell crab roll,Yellow,8.5,2,17.0,Damaged
+2025-11-13,Afternoon,Dynamite,Pink,6.5,3,19.5,Damaged
+2025-12-25,Evening,Karaage kimbap,Orange,6.0,3,18.0,Expired
+2026-01-04,Evening,Dynamite,Pink,6.5,4,26.0,Expired
+2025-11-11,Evening,Crunchy California,Purple,5.5,2,11.0,Overproduction
+2025-12-28,Afternoon,Salmon top hits,Yellow,8.5,3,25.5,Overproduction
+2025-12-11,Afternoon,Monster Maki,Pink,6.5,1,6.5,Overproduction
+2025-11-05,Afternoon,Popcorn Prawn Roll,Pink,6.5,1,6.5,Overproduction
+2025-12-24,Evening,YO!,Orange,6.0,2,12.0,Overproduction
+2025-11-19,Morning,Salmon top hits,Yellow,8.5,1,8.5,Expired
+2025-11-12,Morning,Crunchy California,Purple,5.5,2,11.0,Expired
+2026-01-07,Afternoon,Classic Edamame,Green,3.5,2,7.0,Overproduction
+2025-12-13,Afternoon,Hoisin Duck,Orange,6.0,2,12.0,Overproduction
+2025-10-26,Morning,Strawberry Cheesecake,Purple,5.5,2,11.0,Damaged
+2025-11-29,Afternoon,Hoisin Duck,Orange,6.0,4,24.0,Overproduction
+2025-12-19,Afternoon,Veggie Volcano,Pink,6.5,3,19.5,Damaged
+2025-12-03,Evening,Salmon top hits,Yellow,8.5,4,34.0,Expired
+2025-12-30,Evening,Monster Maki,Pink,6.5,3,19.5,Damaged
+2025-12-29,Evening,Monster Maki,Pink,6.5,4,26.0,Expired
+2025-11-01,Afternoon,Chicken Katsu Sushi Sandwich,Grey,7.5,2,15.0,Expired
+2025-12-25,Afternoon,Classic Edamame,Green,3.5,1,3.5,Overproduction
+2025-12-04,Evening,Tuna non-stop,Yellow,8.5,4,34.0,Overproduction
+2025-11-17,Evening,Kimchi Kimbap,Blue,4.5,2,9.0,Damaged
+2025-10-25,Evening,Salmon,Blue,4.5,2,9.0,Overproduction
+2025-11-22,Afternoon,Veggie Volcano,Pink,6.5,2,13.0,Expired
+2025-11-03,Afternoon,Tuna,Blue,4.5,3,13.5,Overproduction
+2025-11-27,Evening,Classic Edamame,Green,3.5,4,14.0,Overproduction
+2026-01-06,Evening,Nigiri,Purple,5.5,4,22.0,Damaged
+2026-01-19,Afternoon,Veggie,Blue,4.5,1,4.5,Damaged
+2026-01-10,Evening,Popcorn Prawn Roll,Pink,6.5,5,32.5,Expired
+2026-01-19,Morning,Nigiri,Purple,5.5,1,5.5,Expired
+2025-11-22,Afternoon,Salmon top hits,Yellow,8.5,3,25.5,Expired
+2025-11-20,Evening,Scallop nigiri,Yellow,8.5,5,42.5,Expired
+2025-10-26,Evening,Chocolate mochi,Purple,5.5,3,16.5,Expired
+2025-12-11,Evening,Karaage kimbap,Orange,6.0,5,30.0,Damaged
+2025-11-02,Afternoon,Popcorn Prawn Roll,Pink,6.5,4,26.0,Expired
+2026-01-17,Afternoon,Scallop nigiri,Yellow,8.5,3,25.5,Expired
+2025-12-13,Morning,Scallop roll,Pink,6.5,2,13.0,Expired
+2025-11-23,Evening,Miso brownie,Purple,5.5,5,27.5,Overproduction
+2026-01-06,Afternoon,Scallop nigiri,Yellow,8.5,3,25.5,Damaged
+2025-12-09,Evening,Raspberry puff,Pink,6.5,2,13.0,Expired
+2025-12-24,Evening,Tuna,Blue,4.5,4,18.0,Expired
+2025-12-29,Evening,Yasai,Purple,5.5,3,16.5,Expired
+2026-01-13,Morning,BBQ bulgogi roll,Purple,5.5,1,5.5,Damaged
+2025-11-20,Evening,Onigiri,Purple,5.5,4,22.0,Damaged
+2025-12-21,Evening,Spicy Chicken Katsu,Purple,5.5,5,27.5,Overproduction
+2025-10-28,Evening,Nigiri n maki mix,Purple,5.5,2,11.0,Damaged
+2026-01-06,Evening,Raspberry puff,Pink,6.5,2,13.0,Damaged
+2026-01-11,Afternoon,Miso brownie,Purple,5.5,2,11.0,Overproduction
+2025-11-30,Evening,Tuna non-stop,Yellow,8.5,2,17.0,Overproduction
+2025-11-25,Evening,Avocado,Green,3.5,4,14.0,Expired
+2025-11-25,Afternoon,Karaage kimbap,Orange,6.0,2,12.0,Expired
+2025-12-21,Evening,BBQ bulgogi roll,Purple,5.5,5,27.5,Damaged
+2025-12-05,Morning,YO!,Orange,6.0,2,12.0,Expired
+2026-01-17,Morning,Chicken Katsu Sushi Sandwich,Grey,7.5,1,7.5,Overproduction
+2025-12-19,Morning,BBQ bulgogi roll,Purple,5.5,2,11.0,Overproduction
+2025-12-30,Afternoon,Raspberry puff,Pink,6.5,2,13.0,Expired
+2025-12-01,Evening,Hoisin Duck,Orange,6.0,4,24.0,Overproduction
+2025-12-24,Evening,Salmon Dragon,Pink,6.5,5,32.5,Expired
+2025-12-13,Evening,Onigiri,Purple,5.5,3,16.5,Overproduction
+2025-11-22,Evening,Crunchy California,Purple,5.5,3,16.5,Overproduction
+2025-11-20,Evening,Spicy Chicken Katsu,Purple,5.5,5,27.5,Expired
+2026-01-20,Morning,Tuna non-stop,Yellow,8.5,2,17.0,Expired
+2026-01-12,Evening,Kimchi Kimbap,Blue,4.5,5,22.5,Damaged
+2026-01-14,Evening,Kimchi Kimbap,Blue,4.5,2,9.0,Damaged
+2025-10-30,Evening,Dorayaki Pancakes,Purple,5.5,5,27.5,Damaged
+2025-12-29,Evening,Scallop nigiri,Yellow,8.5,3,25.5,Expired
+2026-01-07,Morning,Kaiso Seaweed Salad,Blue,4.5,2,9.0,Expired
+2025-12-03,Evening,Scallop nigiri,Yellow,8.5,4,34.0,Overproduction
+2026-01-19,Evening,Sesame cucumber,Green,3.5,2,7.0,Overproduction
+2026-01-11,Afternoon,Veggie Volcano,Pink,6.5,4,26.0,Expired
+2026-01-21,Morning,Veggie,Blue,4.5,2,9.0,Expired
+2025-11-04,Evening,Kaiso Seaweed Salad,Blue,4.5,4,18.0,Expired
+2025-11-06,Afternoon,Dorayaki Pancakes,Purple,5.5,2,11.0,Overproduction
+2025-12-10,Evening,Salmon,Blue,4.5,2,9.0,Damaged
+2025-10-26,Evening,Hoisin Duck,Orange,6.0,4,24.0,Expired
+2025-11-16,Evening,Dynamite,Pink,6.5,4,26.0,Overproduction
+2025-12-07,Evening,Veggie Volcano,Pink,6.5,4,26.0,Damaged
+2025-10-28,Afternoon,Kaiso Seaweed Salad,Blue,4.5,3,13.5,Damaged
+2025-12-17,Evening,BBQ bulgogi roll,Purple,5.5,4,22.0,Damaged
+2026-01-08,Afternoon,Dorayaki Pancakes,Purple,5.5,2,11.0,Damaged
+2025-10-26,Evening,Salmon,Blue,4.5,2,9.0,Overproduction
+2025-12-19,Afternoon,Classic Edamame,Green,3.5,2,7.0,Damaged
+2026-01-21,Evening,Avocado,Green,3.5,2,7.0,Damaged
+2025-11-22,Evening,Chicken Katsu Sushi Sandwich,Grey,7.5,5,37.5,Overproduction
+2025-11-30,Afternoon,Scallop nigiri,Yellow,8.5,2,17.0,Expired
+2025-12-04,Evening,Nigiri n maki mix,Purple,5.5,2,11.0,Damaged
+2025-12-28,Evening,Popcorn Prawn Roll,Pink,6.5,2,13.0,Damaged
+2025-10-27,Morning,Hoisin Duck,Orange,6.0,2,12.0,Damaged
+2025-10-30,Afternoon,BBQ bulgogi roll,Purple,5.5,3,16.5,Damaged
+2026-01-12,Evening,Nigiri,Purple,5.5,5,27.5,Overproduction
+2025-11-10,Afternoon,Veggie,Blue,4.5,1,4.5,Expired
+2025-12-11,Evening,Kaiso Seaweed Salad,Blue,4.5,3,13.5,Damaged
+2025-12-10,Morning,Kimchi Kimbap,Blue,4.5,1,4.5,Expired
+2025-12-04,Morning,Tuna non-stop,Yellow,8.5,2,17.0,Damaged
+2025-12-21,Morning,Karaage kimbap,Orange,6.0,2,12.0,Damaged
+2025-12-01,Evening,Avocado,Green,3.5,4,14.0,Expired
+2026-01-13,Evening,Veggie,Blue,4.5,4,18.0,Expired
+2025-12-17,Morning,Crunchy California,Purple,5.5,1,5.5,Overproduction
+2025-12-10,Evening,Miso brownie,Purple,5.5,2,11.0,Expired
+2025-12-14,Afternoon,Salmon top hits,Yellow,8.5,1,8.5,Overproduction
+2025-12-11,Afternoon,Hoisin Duck,Orange,6.0,2,12.0,Damaged
+2025-10-31,Evening,Monster Maki,Pink,6.5,2,13.0,Damaged
+2026-01-22,Evening,Kimchi Chicken,Orange,6.0,5,30.0,Overproduction
+2025-12-19,Evening,Mushroom kimbap,Purple,5.5,5,27.5,Expired
+2025-12-29,Afternoon,Mushroom kimbap,Purple,5.5,3,16.5,Overproduction
+2026-01-13,Evening,Scallop roll,Pink,6.5,3,19.5,Damaged
+2025-12-11,Afternoon,Mushroom kimbap,Purple,5.5,4,22.0,Expired
+2025-12-05,Evening,Cotton candy cheesecake,Pink,6.5,2,13.0,Expired
+2025-12-22,Evening,Nigiri,Purple,5.5,3,16.5,Overproduction
+2025-12-23,Afternoon,Strawberry Cheesecake,Purple,5.5,3,16.5,Overproduction
+2025-11-01,Afternoon,Salmon top hits,Yellow,8.5,4,34.0,Expired
+2025-12-18,Evening,Dorayaki Pancakes,Purple,5.5,4,22.0,Expired
+2025-11-02,Afternoon,Scallop roll,Pink,6.5,3,19.5,Damaged
+2025-11-22,Evening,Tuna non-stop,Yellow,8.5,3,25.5,Expired
+2025-11-03,Morning,BBQ bulgogi roll,Purple,5.5,1,5.5,Damaged
+2025-12-21,Afternoon,Monster Maki,Pink,6.5,1,6.5,Damaged
+2025-12-27,Afternoon,Salmon Dragon,Pink,6.5,3,19.5,Damaged
+2025-12-17,Afternoon,Veggie,Blue,4.5,4,18.0,Overproduction
+2026-01-10,Afternoon,Chocolate mochi,Purple,5.5,2,11.0,Expired
+2025-12-15,Evening,Miso brownie,Purple,5.5,2,11.0,Overproduction
+2026-01-21,Evening,Soft shell crab roll,Yellow,8.5,4,34.0,Damaged
+2025-11-20,Evening,Kaiso Seaweed Salad,Blue,4.5,2,9.0,Overproduction
+2025-12-03,Afternoon,Nigiri,Purple,5.5,1,5.5,Expired
+2025-12-13,Evening,Cotton candy cheesecake,Pink,6.5,2,13.0,Overproduction
+2026-01-10,Evening,YO!,Orange,6.0,2,12.0,Damaged
+2025-12-04,Evening,Salmon Dragon,Pink,6.5,4,26.0,Damaged
+2025-12-06,Evening,Kaiso Seaweed Salad,Blue,4.5,2,9.0,Overproduction
+2026-01-18,Evening,Dynamite,Pink,6.5,4,26.0,Overproduction
+2026-01-07,Evening,Nigiri n maki mix,Purple,5.5,3,16.5,Overproduction
+2025-11-04,Evening,Dorayaki Pancakes,Purple,5.5,5,27.5,Overproduction
+2025-12-10,Morning,BBQ bulgogi roll,Purple,5.5,2,11.0,Overproduction
+2025-11-07,Morning,Yasai,Purple,5.5,2,11.0,Expired
+2026-01-16,Afternoon,Kimchi Kimbap,Blue,4.5,3,13.5,Damaged
+2025-11-02,Evening,Cotton candy cheesecake,Pink,6.5,4,26.0,Overproduction
+2025-12-19,Afternoon,Dynamite,Pink,6.5,2,13.0,Overproduction
+2025-12-31,Evening,Classic Edamame,Green,3.5,3,10.5,Damaged
+2026-01-16,Evening,Salmon,Blue,4.5,4,18.0,Damaged
+2025-11-10,Afternoon,Chocolate mochi,Purple,5.5,4,22.0,Overproduction
+2026-01-11,Evening,Nigiri,Purple,5.5,3,16.5,Damaged
+2025-12-08,Evening,Chocolate mochi,Purple,5.5,4,22.0,Overproduction
+2026-01-20,Afternoon,Onigiri,Purple,5.5,3,16.5,Expired
+2025-11-02,Morning,Salmon top hits,Yellow,8.5,2,17.0,Expired
+2025-12-21,Afternoon,Popcorn Prawn Roll,Pink,6.5,1,6.5,Expired
+2025-12-06,Afternoon,Nigiri n maki mix,Purple,5.5,2,11.0,Expired
+2025-12-24,Afternoon,Veggie Volcano,Pink,6.5,1,6.5,Expired
+2025-11-27,Evening,Classic Edamame,Green,3.5,4,14.0,Overproduction
+2026-01-16,Afternoon,Kimchi Kimbap,Blue,4.5,4,18.0,Expired
+2025-12-12,Evening,Soft shell crab roll,Yellow,8.5,3,25.5,Damaged
+2025-12-05,Evening,Yasai,Purple,5.5,4,22.0,Damaged
+2025-11-05,Afternoon,Popcorn Prawn Roll,Pink,6.5,1,6.5,Expired
+2025-12-15,Evening,Chicken Katsu Sushi Sandwich,Grey,7.5,3,22.5,Damaged
+2026-01-20,Evening,Kimchi Chicken,Orange,6.0,4,24.0,Overproduction
+2025-11-16,Evening,Salmon top hits,Yellow,8.5,3,25.5,Expired
+2025-12-05,Evening,Popcorn Prawn Roll,Pink,6.5,4,26.0,Expired
+2025-11-04,Afternoon,Sesame cucumber,Green,3.5,3,10.5,Damaged
+2025-11-25,Afternoon,Salmon,Blue,4.5,2,9.0,Expired
+2025-11-27,Afternoon,Salmon,Blue,4.5,3,13.5,Overproduction
+2025-12-03,Morning,Soft shell crab roll,Yellow,8.5,2,17.0,Overproduction
+2025-11-07,Evening,Kaiso Seaweed Salad,Blue,4.5,4,18.0,Damaged
+2025-11-13,Evening,Nigiri n maki mix,Purple,5.5,2,11.0,Overproduction
+2026-01-12,Evening,Miso brownie,Purple,5.5,3,16.5,Expired
+2025-11-11,Evening,Kimchi Chicken,Orange,6.0,4,24.0,Damaged
+2025-12-03,Evening,Karaage kimbap,Orange,6.0,5,30.0,Damaged
+2025-10-30,Afternoon,Strawberry Cheesecake,Purple,5.5,3,16.5,Expired
+2025-11-04,Afternoon,Tuna,Blue,4.5,1,4.5,Overproduction
+2025-11-10,Afternoon,Avocado,Green,3.5,3,10.5,Damaged
+2025-11-29,Morning,Dynamite,Pink,6.5,1,6.5,Expired
+2025-11-12,Afternoon,Chicken Katsu Sushi Sandwich,Grey,7.5,4,30.0,Overproduction
+2026-01-03,Evening,Crunchy California,Purple,5.5,5,27.5,Expired
+2025-12-27,Evening,Monster Maki,Pink,6.5,2,13.0,Overproduction
+2025-12-16,Afternoon,Kaiso Seaweed Salad,Blue,4.5,2,9.0,Damaged
+2025-10-30,Evening,Nigiri n maki mix,Purple,5.5,5,27.5,Overproduction
+2025-10-25,Evening,Avocado,Green,3.5,2,7.0,Damaged
+2025-11-24,Morning,Chicken Katsu Sushi Sandwich,Grey,7.5,2,15.0,Expired
+2025-11-11,Evening,Veggie Volcano,Pink,6.5,3,19.5,Overproduction
+2025-12-07,Afternoon,Salmon top hits,Yellow,8.5,4,34.0,Damaged
+2025-10-29,Evening,Soft shell crab roll,Yellow,8.5,3,25.5,Overproduction
+2025-11-09,Evening,Mushroom kimbap,Purple,5.5,2,11.0,Expired
+2025-11-16,Morning,Yasai,Purple,5.5,1,5.5,Expired
+2025-11-09,Evening,BBQ bulgogi roll,Purple,5.5,5,27.5,Overproduction
+2025-12-10,Afternoon,Tuna,Blue,4.5,3,13.5,Damaged
+2025-12-30,Morning,Tuna,Blue,4.5,1,4.5,Expired
+2025-10-28,Afternoon,Strawberry Cheesecake,Purple,5.5,4,22.0,Overproduction
+2025-12-27,Evening,Kaiso Seaweed Salad,Blue,4.5,2,9.0,Damaged
+2025-11-18,Afternoon,Chocolate mochi,Purple,5.5,4,22.0,Overproduction
+2026-01-07,Afternoon,Tuna non-stop,Yellow,8.5,1,8.5,Expired
+2025-11-09,Afternoon,Salmon Dragon,Pink,6.5,4,26.0,Damaged
+2025-10-27,Evening,Hoisin Duck,Orange,6.0,2,12.0,Damaged
+2025-10-25,Evening,Cotton candy cheesecake,Pink,6.5,5,32.5,Overproduction
+2025-12-11,Evening,Salmon top hits,Yellow,8.5,4,34.0,Expired
+2025-10-30,Evening,Raspberry puff,Pink,6.5,3,19.5,Damaged
+2025-11-02,Evening,Salmon top hits,Yellow,8.5,2,17.0,Damaged
+2026-01-10,Afternoon,Sesame cucumber,Green,3.5,3,10.5,Overproduction
+2026-01-07,Afternoon,Nigiri n maki mix,Purple,5.5,4,22.0,Expired
+2025-11-02,Evening,Dynamite,Pink,6.5,3,19.5,Expired
+2025-11-29,Evening,Yasai,Purple,5.5,4,22.0,Expired
+2025-12-06,Evening,Spicy Chicken Katsu,Purple,5.5,2,11.0,Expired
+2025-11-09,Evening,Onigiri,Purple,5.5,4,22.0,Expired
+2025-12-21,Morning,Onigiri,Purple,5.5,1,5.5,Damaged
+2025-12-09,Morning,Nigiri n maki mix,Purple,5.5,1,5.5,Overproduction
+2025-12-02,Afternoon,Tuna,Blue,4.5,1,4.5,Overproduction
+2025-11-11,Evening,Kimchi Kimbap,Blue,4.5,2,9.0,Overproduction
+2026-01-17,Evening,Kaiso Seaweed Salad,Blue,4.5,5,22.5,Damaged
+2026-01-03,Morning,Strawberry Cheesecake,Purple,5.5,2,11.0,Damaged
+2025-12-03,Evening,Salmon top hits,Yellow,8.5,3,25.5,Expired
+2025-12-01,Evening,Classic Edamame,Green,3.5,5,17.5,Overproduction
+2025-12-27,Evening,Kaiso Seaweed Salad,Blue,4.5,4,18.0,Expired
+2025-12-22,Evening,Karaage kimbap,Orange,6.0,2,12.0,Damaged
+2026-01-19,Morning,Kimchi Chicken,Orange,6.0,1,6.0,Overproduction
+2025-11-03,Afternoon,Chocolate mochi,Purple,5.5,3,16.5,Overproduction
+2025-12-11,Afternoon,Salmon top hits,Yellow,8.5,2,17.0,Expired
+2025-12-20,Afternoon,Strawberry Cheesecake,Purple,5.5,2,11.0,Damaged
+2025-11-18,Morning,Salmon top hits,Yellow,8.5,2,17.0,Overproduction
+2026-01-14,Evening,Salmon Dragon,Pink,6.5,4,26.0,Expired
+2025-11-19,Evening,Scallop roll,Pink,6.5,5,32.5,Overproduction
+2026-01-01,Morning,Salmon,Blue,4.5,2,9.0,Overproduction
+2025-11-28,Afternoon,Crunchy California,Purple,5.5,3,16.5,Expired
+2025-11-20,Evening,Dynamite,Pink,6.5,5,32.5,Overproduction
+2025-12-21,Evening,Soft shell crab roll,Yellow,8.5,5,42.5,Overproduction
+2026-01-12,Evening,Tuna non-stop,Yellow,8.5,2,17.0,Damaged
+2025-11-21,Evening,Kimchi Kimbap,Blue,4.5,4,18.0,Damaged
+2025-12-27,Evening,Salmon top hits,Yellow,8.5,4,34.0,Overproduction
+2025-11-28,Evening,Monster Maki,Pink,6.5,2,13.0,Damaged
+2025-11-01,Morning,Miso brownie,Purple,5.5,2,11.0,Expired
+2025-11-21,Morning,Spicy Chicken Katsu,Purple,5.5,2,11.0,Damaged
+2025-11-05,Afternoon,Veggie,Blue,4.5,1,4.5,Damaged
+2025-11-10,Evening,Kimchi Kimbap,Blue,4.5,5,22.5,Expired
+2025-12-24,Evening,Classic Edamame,Green,3.5,5,17.5,Expired
+2025-12-23,Evening,Soft shell crab roll,Yellow,8.5,4,34.0,Expired
+2025-10-24,Evening,Scallop nigiri,Yellow,8.5,2,17.0,Overproduction
+2025-12-04,Afternoon,BBQ bulgogi roll,Purple,5.5,4,22.0,Overproduction
+2025-11-14,Evening,Classic Edamame,Green,3.5,2,7.0,Overproduction
+2025-11-03,Morning,Classic Edamame,Green,3.5,1,3.5,Expired
+2025-12-29,Afternoon,Crunchy California,Purple,5.5,4,22.0,Overproduction
+2026-01-16,Morning,Onigiri,Purple,5.5,2,11.0,Damaged
+2025-11-13,Afternoon,Dynamite,Pink,6.5,4,26.0,Damaged
+2026-01-19,Evening,Veggie Volcano,Pink,6.5,5,32.5,Damaged
+2025-11-14,Evening,Nigiri n maki mix,Purple,5.5,4,22.0,Damaged
+2025-12-21,Evening,Cotton candy cheesecake,Pink,6.5,5,32.5,Overproduction
+2026-01-05,Evening,Soft shell crab roll,Yellow,8.5,4,34.0,Damaged
+2025-12-30,Morning,Dorayaki Pancakes,Purple,5.5,2,11.0,Overproduction
+2025-12-18,Afternoon,Miso brownie,Purple,5.5,1,5.5,Damaged
+2025-11-08,Morning,Scallop roll,Pink,6.5,2,13.0,Expired
+2025-12-05,Evening,Strawberry Cheesecake,Purple,5.5,2,11.0,Damaged
+2025-12-31,Afternoon,Salmon,Blue,4.5,2,9.0,Damaged
+2025-12-03,Morning,Mushroom kimbap,Purple,5.5,1,5.5,Damaged
+2025-11-09,Evening,Monster Maki,Pink,6.5,2,13.0,Overproduction
+2025-12-13,Afternoon,Nigiri,Purple,5.5,1,5.5,Damaged
+2026-01-01,Morning,Strawberry Cheesecake,Purple,5.5,2,11.0,Overproduction
+2025-12-14,Afternoon,Raspberry puff,Pink,6.5,4,26.0,Expired
+2026-01-09,Evening,Kaiso Seaweed Salad,Blue,4.5,2,9.0,Expired
+2025-12-02,Evening,Chicken Katsu Sushi Sandwich,Grey,7.5,4,30.0,Overproduction
+2025-10-25,Evening,Veggie,Blue,4.5,3,13.5,Expired
+2025-11-26,Evening,Dorayaki Pancakes,Purple,5.5,3,16.5,Damaged
+2025-11-18,Evening,Nigiri,Purple,5.5,3,16.5,Overproduction
+2026-01-15,Evening,Tuna non-stop,Yellow,8.5,2,17.0,Expired
+2025-11-01,Afternoon,Sesame cucumber,Green,3.5,2,7.0,Overproduction
+2025-11-10,Morning,Salmon,Blue,4.5,1,4.5,Damaged
+2025-12-22,Evening,Salmon,Blue,4.5,3,13.5,Expired
+2025-11-28,Evening,Salmon Dragon,Pink,6.5,4,26.0,Damaged
+2025-11-18,Evening,Onigiri,Purple,5.5,5,27.5,Damaged
+2026-01-22,Afternoon,Soft shell crab roll,Yellow,8.5,1,8.5,Overproduction
+2025-11-21,Afternoon,Sesame cucumber,Green,3.5,4,14.0,Overproduction
+2025-12-23,Afternoon,Strawberry Cheesecake,Purple,5.5,4,22.0,Damaged
+2025-11-13,Morning,Mushroom kimbap,Purple,5.5,2,11.0,Damaged
+2026-01-04,Afternoon,Monster Maki,Pink,6.5,2,13.0,Damaged
+2025-12-20,Evening,Classic Edamame,Green,3.5,5,17.5,Expired
+2025-12-20,Evening,Kimchi Kimbap,Blue,4.5,4,18.0,Overproduction
+2025-11-24,Afternoon,Strawberry Cheesecake,Purple,5.5,1,5.5,Overproduction
+2026-01-20,Afternoon,Yasai,Purple,5.5,4,22.0,Expired
+2026-01-12,Evening,Crunchy California,Purple,5.5,5,27.5,Expired
+2026-01-18,Evening,Soft shell crab roll,Yellow,8.5,4,34.0,Expired
+2025-11-06,Afternoon,Spicy Chicken Katsu,Purple,5.5,3,16.5,Damaged
+2025-11-20,Evening,Mushroom kimbap,Purple,5.5,2,11.0,Expired
+2025-12-26,Afternoon,Salmon,Blue,4.5,1,4.5,Expired
+2025-10-25,Evening,Scallop roll,Pink,6.5,4,26.0,Damaged
+2026-01-07,Evening,Kaiso Seaweed Salad,Blue,4.5,2,9.0,Damaged
+2025-10-26,Afternoon,Spicy Chicken Katsu,Purple,5.5,1,5.5,Overproduction
+2025-12-22,Evening,Strawberry Cheesecake,Purple,5.5,2,11.0,Damaged
+2025-12-27,Evening,Strawberry Cheesecake,Purple,5.5,2,11.0,Expired
+2026-01-13,Evening,Cotton candy cheesecake,Pink,6.5,2,13.0,Overproduction
+2026-01-15,Evening,Tuna non-stop,Yellow,8.5,2,17.0,Expired
+2025-12-11,Morning,Tuna,Blue,4.5,2,9.0,Expired
+2025-12-07,Afternoon,Mushroom kimbap,Purple,5.5,3,16.5,Damaged
+2025-12-22,Evening,Kaiso Seaweed Salad,Blue,4.5,2,9.0,Overproduction
+2026-01-16,Afternoon,Hoisin Duck,Orange,6.0,2,12.0,Overproduction
+2025-11-12,Evening,Dorayaki Pancakes,Purple,5.5,4,22.0,Expired
+2026-01-01,Morning,YO!,Orange,6.0,2,12.0,Expired
+2025-11-24,Evening,Veggie Volcano,Pink,6.5,4,26.0,Expired
+2025-12-24,Morning,Avocado,Green,3.5,1,3.5,Expired
+2026-01-10,Afternoon,Yasai,Purple,5.5,1,5.5,Overproduction
+2026-01-01,Evening,Nigiri n maki mix,Purple,5.5,2,11.0,Expired
+2025-11-01,Morning,Monster Maki,Pink,6.5,1,6.5,Damaged
+2026-01-11,Afternoon,Avocado,Green,3.5,4,14.0,Expired
+2025-12-18,Evening,Tuna,Blue,4.5,3,13.5,Expired
+2025-12-10,Afternoon,Tuna non-stop,Yellow,8.5,3,25.5,Expired
+2026-01-09,Morning,BBQ bulgogi roll,Purple,5.5,2,11.0,Overproduction
+2025-11-21,Morning,Salmon,Blue,4.5,2,9.0,Damaged
+2025-11-15,Evening,Dynamite,Pink,6.5,4,26.0,Overproduction
+2025-12-01,Evening,Crunchy California,Purple,5.5,3,16.5,Overproduction
+2025-11-29,Afternoon,Scallop roll,Pink,6.5,1,6.5,Overproduction
+2026-01-13,Evening,Spicy Chicken Katsu,Purple,5.5,3,16.5,Overproduction
+2026-01-13,Afternoon,YO!,Orange,6.0,3,18.0,Expired
+2025-12-02,Evening,Nigiri,Purple,5.5,2,11.0,Expired
+2026-01-03,Morning,Crunchy California,Purple,5.5,1,5.5,Expired
+2025-12-03,Morning,Sesame cucumber,Green,3.5,2,7.0,Expired
+2025-10-30,Afternoon,Dynamite,Pink,6.5,4,26.0,Expired
+2025-12-06,Afternoon,Scallop roll,Pink,6.5,4,26.0,Overproduction
+2025-11-23,Evening,Dynamite,Pink,6.5,4,26.0,Damaged
+2025-11-01,Evening,BBQ bulgogi roll,Purple,5.5,3,16.5,Overproduction
+2025-11-12,Morning,Salmon Dragon,Pink,6.5,2,13.0,Damaged
+2025-11-12,Evening,Soft shell crab roll,Yellow,8.5,3,25.5,Expired
+2026-01-21,Evening,Sesame cucumber,Green,3.5,3,10.5,Damaged
+2025-10-30,Afternoon,Salmon,Blue,4.5,1,4.5,Overproduction
+2025-12-21,Evening,Mushroom kimbap,Purple,5.5,3,16.5,Expired
+2026-01-03,Evening,Soft shell crab roll,Yellow,8.5,2,17.0,Expired
+2025-11-18,Afternoon,Scallop nigiri,Yellow,8.5,3,25.5,Overproduction
+2025-10-30,Morning,Dynamite,Pink,6.5,1,6.5,Expired
+2026-01-05,Evening,Tuna non-stop,Yellow,8.5,2,17.0,Expired
+2025-12-16,Afternoon,Spicy Chicken Katsu,Purple,5.5,3,16.5,Expired
+2026-01-17,Afternoon,Kimchi Kimbap,Blue,4.5,3,13.5,Damaged
+2026-01-17,Afternoon,Scallop roll,Pink,6.5,1,6.5,Damaged
+2025-11-04,Evening,Yasai,Purple,5.5,2,11.0,Damaged
+2025-11-02,Evening,Avocado,Green,3.5,5,17.5,Damaged
+2025-11-13,Afternoon,Chicken Katsu Sushi Sandwich,Grey,7.5,4,30.0,Overproduction
+2026-01-07,Evening,Scallop roll,Pink,6.5,5,32.5,Damaged
+2026-01-22,Evening,Popcorn Prawn Roll,Pink,6.5,5,32.5,Damaged
+2025-11-17,Afternoon,Chicken Katsu Sushi Sandwich,Grey,7.5,2,15.0,Expired
+2025-12-19,Afternoon,Salmon top hits,Yellow,8.5,1,8.5,Expired
+2026-01-22,Afternoon,Spicy Chicken Katsu,Purple,5.5,3,16.5,Expired
+2025-11-18,Evening,Hoisin Duck,Orange,6.0,5,30.0,Expired
+2026-01-14,Evening,Strawberry Cheesecake,Purple,5.5,4,22.0,Damaged
+2025-11-26,Evening,Yasai,Purple,5.5,5,27.5,Expired
+2025-11-27,Afternoon,Veggie,Blue,4.5,3,13.5,Expired
+2026-01-18,Evening,Nigiri,Purple,5.5,4,22.0,Overproduction
+2025-11-28,Evening,Monster Maki,Pink,6.5,5,32.5,Overproduction
+2025-10-25,Evening,Kaiso Seaweed Salad,Blue,4.5,5,22.5,Expired
+2026-01-16,Afternoon,Sesame cucumber,Green,3.5,2,7.0,Expired
+2025-11-16,Evening,Salmon top hits,Yellow,8.5,2,17.0,Overproduction
+2025-12-27,Evening,Soft shell crab roll,Yellow,8.5,3,25.5,Overproduction
+2025-11-18,Evening,Salmon,Blue,4.5,4,18.0,Overproduction
+2026-01-20,Afternoon,Classic Edamame,Green,3.5,2,7.0,Overproduction
+2026-01-05,Evening,Veggie Volcano,Pink,6.5,5,32.5,Overproduction
+2025-11-29,Evening,Chocolate mochi,Purple,5.5,3,16.5,Expired
+2025-12-07,Evening,Spicy Chicken Katsu,Purple,5.5,2,11.0,Damaged
+2025-12-04,Evening,Nigiri,Purple,5.5,5,27.5,Expired
+2025-12-01,Afternoon,Spicy Chicken Katsu,Purple,5.5,2,11.0,Expired
+2026-01-19,Morning,Popcorn Prawn Roll,Pink,6.5,2,13.0,Overproduction
+2026-01-12,Afternoon,Dorayaki Pancakes,Purple,5.5,4,22.0,Expired
+2026-01-09,Evening,Popcorn Prawn Roll,Pink,6.5,3,19.5,Overproduction
+2025-12-06,Afternoon,Crunchy California,Purple,5.5,1,5.5,Damaged
+2025-12-07,Evening,Salmon,Blue,4.5,5,22.5,Damaged
+2025-11-07,Evening,Nigiri,Purple,5.5,3,16.5,Overproduction
+2025-12-12,Evening,Sesame cucumber,Green,3.5,2,7.0,Overproduction
+2026-01-09,Morning,Mushroom kimbap,Purple,5.5,1,5.5,Damaged
+2025-11-09,Afternoon,YO!,Orange,6.0,1,6.0,Expired
+2025-12-14,Evening,Hoisin Duck,Orange,6.0,2,12.0,Overproduction
+2025-12-24,Morning,Yasai,Purple,5.5,1,5.5,Overproduction
+2025-10-27,Evening,Strawberry Cheesecake,Purple,5.5,4,22.0,Expired
+2025-11-25,Evening,Miso brownie,Purple,5.5,5,27.5,Damaged
+2025-11-12,Evening,BBQ bulgogi roll,Purple,5.5,4,22.0,Overproduction
+2025-11-13,Evening,BBQ bulgogi roll,Purple,5.5,2,11.0,Expired
+2025-11-09,Evening,Scallop nigiri,Yellow,8.5,3,25.5,Overproduction
+2025-12-15,Evening,Classic Edamame,Green,3.5,3,10.5,Overproduction
+2026-01-19,Morning,Raspberry puff,Pink,6.5,2,13.0,Damaged
+2025-11-17,Afternoon,Kaiso Seaweed Salad,Blue,4.5,1,4.5,Damaged
+2025-10-26,Evening,Avocado,Green,3.5,4,14.0,Damaged
+2026-01-11,Evening,Miso brownie,Purple,5.5,3,16.5,Expired
+2025-11-06,Evening,Nigiri,Purple,5.5,3,16.5,Damaged
+2026-01-10,Evening,Monster Maki,Pink,6.5,3,19.5,Overproduction
+2025-12-24,Afternoon,Cotton candy cheesecake,Pink,6.5,2,13.0,Expired
+2025-12-05,Evening,Raspberry puff,Pink,6.5,3,19.5,Overproduction
+2026-01-01,Afternoon,Dorayaki Pancakes,Purple,5.5,4,22.0,Damaged
+2025-12-18,Evening,Salmon Dragon,Pink,6.5,4,26.0,Damaged
+2025-11-25,Afternoon,Karaage kimbap,Orange,6.0,2,12.0,Overproduction
+2025-12-09,Morning,Nigiri,Purple,5.5,2,11.0,Damaged
+2026-01-03,Evening,Salmon top hits,Yellow,8.5,5,42.5,Overproduction
+2025-12-12,Evening,Onigiri,Purple,5.5,3,16.5,Overproduction
+2026-01-13,Afternoon,Popcorn Prawn Roll,Pink,6.5,4,26.0,Expired
+2025-12-13,Evening,Crunchy California,Purple,5.5,4,22.0,Expired
+2026-01-21,Afternoon,Sesame cucumber,Green,3.5,1,3.5,Damaged
+2026-01-15,Evening,Soft shell crab roll,Yellow,8.5,4,34.0,Damaged
+2026-01-07,Morning,Kimchi Chicken,Orange,6.0,1,6.0,Expired
+2026-01-17,Evening,Scallop nigiri,Yellow,8.5,2,17.0,Damaged
+2025-11-14,Afternoon,Soft shell crab roll,Yellow,8.5,4,34.0,Expired
+2025-12-31,Evening,Karaage kimbap,Orange,6.0,4,24.0,Overproduction
+2025-12-06,Evening,Salmon Dragon,Pink,6.5,4,26.0,Expired
+2025-11-20,Evening,Avocado,Green,3.5,4,14.0,Damaged
+2025-11-03,Evening,Onigiri,Purple,5.5,3,16.5,Overproduction
+2025-12-05,Afternoon,YO!,Orange,6.0,2,12.0,Expired
+2026-01-01,Evening,Karaage kimbap,Orange,6.0,5,30.0,Overproduction
+2025-11-17,Evening,Dorayaki Pancakes,Purple,5.5,3,16.5,Damaged
+2025-11-23,Afternoon,Kimchi Chicken,Orange,6.0,2,12.0,Overproduction
+2026-01-10,Evening,Yasai,Purple,5.5,2,11.0,Damaged
+2025-12-12,Evening,Salmon,Blue,4.5,4,18.0,Expired
+2026-01-04,Afternoon,Soft shell crab roll,Yellow,8.5,2,17.0,Expired
+2025-12-31,Afternoon,Raspberry puff,Pink,6.5,3,19.5,Expired
+2025-12-31,Evening,Monster Maki,Pink,6.5,3,19.5,Expired
+2026-01-13,Evening,BBQ bulgogi roll,Purple,5.5,2,11.0,Damaged
+2025-11-30,Evening,Classic Edamame,Green,3.5,2,7.0,Expired
+2025-12-04,Afternoon,Onigiri,Purple,5.5,3,16.5,Expired
+2025-11-23,Evening,Kimchi Chicken,Orange,6.0,4,24.0,Damaged
+2025-11-05,Afternoon,Kimchi Kimbap,Blue,4.5,2,9.0,Overproduction
+2025-12-22,Evening,Scallop roll,Pink,6.5,5,32.5,Damaged
+2025-12-16,Afternoon,Monster Maki,Pink,6.5,3,19.5,Overproduction
+2026-01-02,Morning,Dorayaki Pancakes,Purple,5.5,1,5.5,Damaged
+2025-12-27,Evening,Dorayaki Pancakes,Purple,5.5,5,27.5,Damaged
+2025-12-11,Morning,Kaiso Seaweed Salad,Blue,4.5,1,4.5,Overproduction
+2025-12-03,Evening,Chicken Katsu Sushi Sandwich,Grey,7.5,4,30.0,Expired
+2025-11-12,Evening,Scallop roll,Pink,6.5,5,32.5,Expired
+2025-12-30,Evening,Yasai,Purple,5.5,5,27.5,Overproduction
+2025-11-01,Evening,Popcorn Prawn Roll,Pink,6.5,2,13.0,Overproduction
+2025-11-30,Afternoon,Soft shell crab roll,Yellow,8.5,4,34.0,Damaged
+2025-12-20,Morning,Dynamite,Pink,6.5,2,13.0,Overproduction
+2025-12-20,Evening,Cotton candy cheesecake,Pink,6.5,5,32.5,Expired
+2025-12-28,Afternoon,Veggie,Blue,4.5,4,18.0,Damaged
+2025-12-03,Evening,Veggie Volcano,Pink,6.5,4,26.0,Overproduction
+2025-12-24,Afternoon,Karaage kimbap,Orange,6.0,1,6.0,Expired
+2025-12-19,Afternoon,Monster Maki,Pink,6.5,2,13.0,Overproduction
+2025-12-25,Evening,Salmon Dragon,Pink,6.5,3,19.5,Damaged
+2025-12-01,Morning,Raspberry puff,Pink,6.5,2,13.0,Expired
+2025-11-19,Evening,Hoisin Duck,Orange,6.0,2,12.0,Damaged
+2025-11-29,Evening,Crunchy California,Purple,5.5,2,11.0,Overproduction
+2026-01-15,Evening,Crunchy California,Purple,5.5,5,27.5,Expired
+2025-10-29,Evening,Mushroom kimbap,Purple,5.5,2,11.0,Damaged
+2026-01-19,Evening,YO!,Orange,6.0,3,18.0,Overproduction
+2025-11-16,Evening,Spicy Chicken Katsu,Purple,5.5,4,22.0,Damaged
+2025-10-29,Evening,Tuna non-stop,Yellow,8.5,3,25.5,Overproduction
+2025-11-26,Afternoon,Veggie Volcano,Pink,6.5,4,26.0,Expired
+2026-01-20,Evening,Soft shell crab roll,Yellow,8.5,5,42.5,Expired
+2026-01-12,Afternoon,YO!,Orange,6.0,4,24.0,Damaged
+2026-01-16,Evening,Veggie Volcano,Pink,6.5,3,19.5,Overproduction
+2025-11-21,Evening,Cotton candy cheesecake,Pink,6.5,3,19.5,Overproduction
+2025-12-27,Afternoon,Dynamite,Pink,6.5,4,26.0,Expired
+2025-11-11,Afternoon,Scallop nigiri,Yellow,8.5,2,17.0,Overproduction
+2025-11-15,Evening,Spicy Chicken Katsu,Purple,5.5,2,11.0,Expired
+2025-12-25,Afternoon,Tuna non-stop,Yellow,8.5,4,34.0,Overproduction
+2025-12-22,Morning,Nigiri,Purple,5.5,1,5.5,Expired
+2025-11-07,Evening,Avocado,Green,3.5,4,14.0,Overproduction
+2025-11-02,Evening,Mushroom kimbap,Purple,5.5,4,22.0,Expired
+2025-12-01,Evening,Spicy Chicken Katsu,Purple,5.5,5,27.5,Expired
+2025-11-13,Morning,Miso brownie,Purple,5.5,1,5.5,Damaged
+2025-11-21,Morning,Tuna,Blue,4.5,1,4.5,Damaged
+2025-11-09,Evening,Scallop nigiri,Yellow,8.5,5,42.5,Expired
+2026-01-06,Evening,Karaage kimbap,Orange,6.0,5,30.0,Expired
+2025-11-30,Afternoon,Veggie,Blue,4.5,1,4.5,Damaged
+2026-01-19,Evening,Soft shell crab roll,Yellow,8.5,4,34.0,Overproduction
+2026-01-04,Evening,Spicy Chicken Katsu,Purple,5.5,4,22.0,Damaged
+2025-12-31,Afternoon,Hoisin Duck,Orange,6.0,4,24.0,Overproduction
+2025-11-23,Evening,Popcorn Prawn Roll,Pink,6.5,3,19.5,Overproduction
+2025-11-20,Morning,Soft shell crab roll,Yellow,8.5,2,17.0,Expired
+2026-01-17,Afternoon,Spicy Chicken Katsu,Purple,5.5,3,16.5,Damaged
+2025-12-03,Morning,Karaage kimbap,Orange,6.0,2,12.0,Overproduction
+2025-11-09,Afternoon,Scallop nigiri,Yellow,8.5,3,25.5,Overproduction
+2026-01-07,Morning,Spicy Chicken Katsu,Purple,5.5,2,11.0,Overproduction
+2025-10-25,Morning,Kaiso Seaweed Salad,Blue,4.5,1,4.5,Damaged
+2025-12-08,Evening,Soft shell crab roll,Yellow,8.5,3,25.5,Damaged
+2025-11-01,Evening,Chicken Katsu Sushi Sandwich,Grey,7.5,2,15.0,Damaged
+2026-01-18,Evening,Karaage kimbap,Orange,6.0,5,30.0,Damaged
+2025-12-19,Evening,Veggie,Blue,4.5,2,9.0,Overproduction
+2026-01-17,Afternoon,Soft shell crab roll,Yellow,8.5,3,25.5,Damaged
+2026-01-14,Afternoon,Onigiri,Purple,5.5,1,5.5,Expired
+2025-11-09,Evening,Sesame cucumber,Green,3.5,4,14.0,Damaged
+2025-11-04,Evening,Miso brownie,Purple,5.5,2,11.0,Damaged
+2025-11-21,Afternoon,Scallop roll,Pink,6.5,4,26.0,Overproduction
+2026-01-19,Evening,Hoisin Duck,Orange,6.0,5,30.0,Overproduction
+2026-01-16,Evening,Yasai,Purple,5.5,3,16.5,Damaged
+2025-11-22,Evening,Mushroom kimbap,Purple,5.5,4,22.0,Overproduction
+2025-11-18,Evening,Hoisin Duck,Orange,6.0,5,30.0,Expired
+2025-11-16,Afternoon,Karaage kimbap,Orange,6.0,1,6.0,Expired
+2025-11-08,Evening,Kimchi Kimbap,Blue,4.5,5,22.5,Damaged
+2025-12-30,Morning,Dorayaki Pancakes,Purple,5.5,2,11.0,Expired
+2026-01-01,Evening,Onigiri,Purple,5.5,3,16.5,Damaged
+2025-11-23,Afternoon,Salmon Dragon,Pink,6.5,4,26.0,Damaged
+2025-10-31,Evening,Tuna,Blue,4.5,4,18.0,Overproduction
+2025-12-10,Afternoon,Nigiri,Purple,5.5,1,5.5,Overproduction
+2025-12-08,Afternoon,Salmon Dragon,Pink,6.5,1,6.5,Expired
+2025-12-26,Morning,Kaiso Seaweed Salad,Blue,4.5,1,4.5,Overproduction
+2025-11-19,Morning,Tuna non-stop,Yellow,8.5,1,8.5,Damaged
+2025-12-24,Afternoon,Veggie Volcano,Pink,6.5,3,19.5,Overproduction
+2026-01-14,Evening,Mushroom kimbap,Purple,5.5,3,16.5,Expired
+2026-01-17,Evening,Kimchi Kimbap,Blue,4.5,2,9.0,Overproduction
+2025-12-24,Evening,Mushroom kimbap,Purple,5.5,4,22.0,Expired
+2026-01-08,Morning,Veggie,Blue,4.5,2,9.0,Overproduction
+2025-11-17,Evening,Yasai,Purple,5.5,2,11.0,Overproduction
+2025-12-27,Evening,Chicken Katsu Sushi Sandwich,Grey,7.5,2,15.0,Damaged
+2025-12-02,Evening,Kaiso Seaweed Salad,Blue,4.5,4,18.0,Damaged
+2025-12-21,Evening,Salmon top hits,Yellow,8.5,2,17.0,Damaged
+2025-11-04,Evening,Salmon,Blue,4.5,2,9.0,Damaged
+2025-11-27,Evening,Popcorn Prawn Roll,Pink,6.5,3,19.5,Overproduction
+2025-10-24,Afternoon,Tuna non-stop,Yellow,8.5,2,17.0,Expired
+2025-11-20,Afternoon,Strawberry Cheesecake,Purple,5.5,4,22.0,Overproduction
+2025-10-25,Evening,Chicken Katsu Sushi Sandwich,Grey,7.5,3,22.5,Expired
+2026-01-06,Afternoon,Tuna non-stop,Yellow,8.5,4,34.0,Damaged
+2025-11-01,Evening,Chocolate mochi,Purple,5.5,2,11.0,Overproduction
+2025-10-26,Afternoon,Monster Maki,Pink,6.5,1,6.5,Expired
+2025-12-12,Afternoon,Crunchy California,Purple,5.5,1,5.5,Overproduction
+2025-11-22,Morning,Nigiri,Purple,5.5,2,11.0,Overproduction
+2025-12-07,Evening,Hoisin Duck,Orange,6.0,3,18.0,Expired
+2026-01-02,Evening,Sesame cucumber,Green,3.5,5,17.5,Damaged
+2025-12-21,Evening,Onigiri,Purple,5.5,3,16.5,Expired
+2025-12-26,Morning,Soft shell crab roll,Yellow,8.5,2,17.0,Expired
+2025-11-18,Morning,Cotton candy cheesecake,Pink,6.5,1,6.5,Expired
+2026-01-08,Evening,Onigiri,Purple,5.5,2,11.0,Expired
+2026-01-22,Afternoon,Spicy Chicken Katsu,Purple,5.5,2,11.0,Expired
+2025-11-06,Evening,Nigiri,Purple,5.5,5,27.5,Damaged
+2026-01-11,Evening,Scallop roll,Pink,6.5,2,13.0,Damaged
+2026-01-01,Evening,YO!,Orange,6.0,4,24.0,Expired
+2026-01-17,Afternoon,Spicy Chicken Katsu,Purple,5.5,1,5.5,Expired
+2025-11-14,Evening,Strawberry Cheesecake,Purple,5.5,5,27.5,Expired
+2025-12-24,Evening,Crunchy California,Purple,5.5,4,22.0,Expired
+2026-01-06,Evening,Scallop nigiri,Yellow,8.5,3,25.5,Damaged
+2025-11-15,Afternoon,Dorayaki Pancakes,Purple,5.5,4,22.0,Expired
+2025-12-15,Evening,Soft shell crab roll,Yellow,8.5,3,25.5,Expired
+2026-01-03,Afternoon,Chicken Katsu Sushi Sandwich,Grey,7.5,1,7.5,Overproduction
+2025-12-11,Afternoon,Salmon Dragon,Pink,6.5,1,6.5,Expired
+2025-10-31,Evening,Monster Maki,Pink,6.5,5,32.5,Overproduction
+2025-12-08,Afternoon,Sesame cucumber,Green,3.5,3,10.5,Expired
+2025-11-12,Evening,Dorayaki Pancakes,Purple,5.5,2,11.0,Expired
+2025-11-09,Evening,Onigiri,Purple,5.5,4,22.0,Expired
+2025-12-21,Afternoon,Scallop nigiri,Yellow,8.5,3,25.5,Expired
+2025-12-23,Evening,Monster Maki,Pink,6.5,2,13.0,Damaged
+2025-12-31,Evening,Salmon,Blue,4.5,3,13.5,Expired
+2025-12-10,Afternoon,Salmon top hits,Yellow,8.5,4,34.0,Expired
+2025-12-16,Morning,Crunchy California,Purple,5.5,1,5.5,Damaged
+2025-11-28,Evening,Tuna,Blue,4.5,5,22.5,Expired
+2025-10-30,Evening,Tuna,Blue,4.5,5,22.5,Expired
+2025-12-29,Evening,Monster Maki,Pink,6.5,5,32.5,Expired
+2025-11-07,Evening,Monster Maki,Pink,6.5,4,26.0,Damaged
+2025-11-21,Morning,Sesame cucumber,Green,3.5,2,7.0,Expired
+2025-11-25,Evening,Dorayaki Pancakes,Purple,5.5,3,16.5,Damaged
+2025-12-13,Morning,Salmon top hits,Yellow,8.5,2,17.0,Damaged
+2025-12-28,Morning,Avocado,Green,3.5,2,7.0,Overproduction
+2025-11-17,Evening,Avocado,Green,3.5,3,10.5,Overproduction
+2026-01-21,Afternoon,Karaage kimbap,Orange,6.0,4,24.0,Damaged
+2026-01-01,Evening,YO!,Orange,6.0,5,30.0,Damaged
+2026-01-08,Evening,Mushroom kimbap,Purple,5.5,5,27.5,Overproduction
+2025-11-24,Evening,Veggie,Blue,4.5,4,18.0,Overproduction
+2025-12-30,Evening,Kimchi Chicken,Orange,6.0,2,12.0,Overproduction
+2025-11-22,Evening,Avocado,Green,3.5,2,7.0,Overproduction
+2025-11-27,Evening,Sesame cucumber,Green,3.5,2,7.0,Expired
+2025-10-29,Evening,Tuna,Blue,4.5,4,18.0,Overproduction
+2025-11-02,Evening,Spicy Chicken Katsu,Purple,5.5,5,27.5,Expired
+2025-12-19,Evening,Tuna,Blue,4.5,2,9.0,Expired
+2026-01-15,Evening,Onigiri,Purple,5.5,4,22.0,Damaged
+2025-11-28,Afternoon,Hoisin Duck,Orange,6.0,1,6.0,Expired
+2025-11-18,Morning,Strawberry Cheesecake,Purple,5.5,1,5.5,Damaged
+2026-01-12,Evening,Nigiri n maki mix,Purple,5.5,4,22.0,Overproduction
+2026-01-08,Evening,Salmon,Blue,4.5,4,18.0,Damaged
+2026-01-13,Morning,Avocado,Green,3.5,1,3.5,Damaged
+2025-10-24,Evening,Tuna,Blue,4.5,2,9.0,Expired
+2025-11-09,Afternoon,Nigiri,Purple,5.5,2,11.0,Damaged
+2025-11-13,Evening,Scallop nigiri,Yellow,8.5,2,17.0,Overproduction
+2025-12-08,Afternoon,Veggie Volcano,Pink,6.5,1,6.5,Overproduction
+2025-10-28,Afternoon,Nigiri n maki mix,Purple,5.5,4,22.0,Expired
+2025-11-06,Evening,YO!,Orange,6.0,5,30.0,Expired
+2025-12-03,Evening,Spicy Chicken Katsu,Purple,5.5,5,27.5,Overproduction
+2025-11-16,Morning,Miso brownie,Purple,5.5,2,11.0,Expired
+2025-12-06,Evening,Veggie Volcano,Pink,6.5,5,32.5,Damaged
+2026-01-11,Evening,Classic Edamame,Green,3.5,2,7.0,Expired
+2025-11-07,Afternoon,Nigiri,Purple,5.5,4,22.0,Overproduction
+2026-01-04,Evening,Sesame cucumber,Green,3.5,4,14.0,Expired
+2026-01-17,Evening,Onigiri,Purple,5.5,5,27.5,Overproduction
+2026-01-02,Evening,Karaage kimbap,Orange,6.0,5,30.0,Damaged
+2025-11-17,Afternoon,Soft shell crab roll,Yellow,8.5,4,34.0,Damaged
+2025-11-08,Evening,Avocado,Green,3.5,2,7.0,Damaged
+2025-11-15,Afternoon,Chocolate mochi,Purple,5.5,3,16.5,Overproduction
+2025-10-31,Evening,Scallop roll,Pink,6.5,4,26.0,Expired
+2025-11-23,Evening,Salmon top hits,Yellow,8.5,4,34.0,Damaged
+2025-11-05,Afternoon,Salmon,Blue,4.5,1,4.5,Overproduction
+2025-10-30,Afternoon,Kaiso Seaweed Salad,Blue,4.5,1,4.5,Overproduction
+2025-11-03,Morning,Kaiso Seaweed Salad,Blue,4.5,2,9.0,Damaged
+2025-12-06,Evening,BBQ bulgogi roll,Purple,5.5,3,16.5,Overproduction
+2026-01-10,Morning,Spicy Chicken Katsu,Purple,5.5,1,5.5,Overproduction
+2025-11-11,Evening,Salmon top hits,Yellow,8.5,2,17.0,Overproduction
+2025-12-31,Morning,Salmon top hits,Yellow,8.5,2,17.0,Overproduction
+2025-10-27,Afternoon,Cotton candy cheesecake,Pink,6.5,4,26.0,Overproduction
+2026-01-11,Morning,Mushroom kimbap,Purple,5.5,2,11.0,Expired
+2025-12-23,Evening,Karaage kimbap,Orange,6.0,2,12.0,Damaged
+2025-11-18,Evening,Tuna non-stop,Yellow,8.5,2,17.0,Damaged
+2025-11-30,Evening,Veggie Volcano,Pink,6.5,3,19.5,Overproduction
+2025-12-12,Evening,Tuna,Blue,4.5,2,9.0,Damaged
+2025-10-27,Afternoon,Nigiri,Purple,5.5,4,22.0,Damaged
+2026-01-15,Evening,Chicken Katsu Sushi Sandwich,Grey,7.5,2,15.0,Expired
+2025-12-05,Afternoon,Yasai,Purple,5.5,4,22.0,Damaged
+2025-12-25,Afternoon,Nigiri,Purple,5.5,3,16.5,Damaged
+2026-01-11,Evening,Dynamite,Pink,6.5,5,32.5,Overproduction
+2025-12-23,Evening,Popcorn Prawn Roll,Pink,6.5,3,19.5,Expired
+2025-10-31,Evening,Hoisin Duck,Orange,6.0,3,18.0,Expired
+2025-12-13,Evening,Salmon top hits,Yellow,8.5,5,42.5,Damaged
+2025-12-06,Evening,Hoisin Duck,Orange,6.0,3,18.0,Expired
+2025-10-28,Afternoon,Miso brownie,Purple,5.5,1,5.5,Overproduction
+2025-12-05,Evening,Sesame cucumber,Green,3.5,5,17.5,Overproduction
+2026-01-09,Morning,Scallop nigiri,Yellow,8.5,1,8.5,Damaged
+2025-11-03,Afternoon,Classic Edamame,Green,3.5,3,10.5,Overproduction
+2026-01-16,Afternoon,Salmon top hits,Yellow,8.5,2,17.0,Damaged
+2025-12-26,Evening,Scallop nigiri,Yellow,8.5,4,34.0,Expired
+2025-12-29,Evening,Dynamite,Pink,6.5,4,26.0,Overproduction
+2026-01-17,Evening,YO!,Orange,6.0,2,12.0,Expired
+2026-01-03,Evening,Monster Maki,Pink,6.5,5,32.5,Damaged
+2025-11-07,Evening,Dorayaki Pancakes,Purple,5.5,3,16.5,Overproduction
+2025-12-22,Morning,Crunchy California,Purple,5.5,2,11.0,Expired
+2025-12-14,Evening,Salmon Dragon,Pink,6.5,4,26.0,Expired
+2026-01-22,Evening,Karaage kimbap,Orange,6.0,5,30.0,Overproduction
+2025-11-12,Afternoon,Spicy Chicken Katsu,Purple,5.5,3,16.5,Damaged
+2026-01-04,Evening,Raspberry puff,Pink,6.5,3,19.5,Damaged
+2026-01-17,Evening,Popcorn Prawn Roll,Pink,6.5,5,32.5,Damaged
+2025-11-28,Evening,Tuna non-stop,Yellow,8.5,3,25.5,Expired
+2025-12-07,Afternoon,Spicy Chicken Katsu,Purple,5.5,4,22.0,Damaged
+2025-11-04,Evening,Chocolate mochi,Purple,5.5,2,11.0,Expired
+2025-12-23,Afternoon,Monster Maki,Pink,6.5,4,26.0,Damaged
+2025-11-20,Evening,Miso brownie,Purple,5.5,4,22.0,Expired
+2025-12-11,Morning,Miso brownie,Purple,5.5,2,11.0,Overproduction
+2025-12-14,Evening,Kimchi Chicken,Orange,6.0,2,12.0,Expired
+2025-11-04,Evening,Hoisin Duck,Orange,6.0,4,24.0,Damaged
+2025-11-11,Afternoon,Strawberry Cheesecake,Purple,5.5,4,22.0,Overproduction
+2025-11-15,Afternoon,Raspberry puff,Pink,6.5,2,13.0,Expired
+2026-01-03,Evening,Yasai,Purple,5.5,2,11.0,Overproduction
+2025-12-15,Afternoon,Spicy Chicken Katsu,Purple,5.5,2,11.0,Overproduction
+2025-12-28,Afternoon,Dorayaki Pancakes,Purple,5.5,3,16.5,Expired
+2025-10-31,Morning,Kimchi Kimbap,Blue,4.5,2,9.0,Overproduction
+2025-11-01,Afternoon,Crunchy California,Purple,5.5,2,11.0,Expired
+2025-10-27,Evening,Miso brownie,Purple,5.5,5,27.5,Damaged
+2026-01-07,Evening,Salmon Dragon,Pink,6.5,4,26.0,Damaged
+2025-11-23,Evening,Kaiso Seaweed Salad,Blue,4.5,4,18.0,Damaged
+2025-12-14,Evening,Yasai,Purple,5.5,5,27.5,Damaged
+2026-01-05,Evening,Scallop roll,Pink,6.5,5,32.5,Damaged
+2026-01-04,Morning,Scallop roll,Pink,6.5,1,6.5,Damaged
+2025-11-01,Morning,Chocolate mochi,Purple,5.5,1,5.5,Expired
+2026-01-14,Evening,Salmon Dragon,Pink,6.5,2,13.0,Damaged
+2025-12-25,Afternoon,Classic Edamame,Green,3.5,4,14.0,Damaged
+2026-01-16,Evening,Dynamite,Pink,6.5,3,19.5,Damaged
+2026-01-11,Evening,Crunchy California,Purple,5.5,5,27.5,Damaged
+2026-01-13,Evening,Scallop nigiri,Yellow,8.5,3,25.5,Expired
+2026-01-10,Evening,Nigiri,Purple,5.5,2,11.0,Expired
+2025-11-23,Afternoon,Onigiri,Purple,5.5,1,5.5,Overproduction
+2026-01-21,Evening,Miso brownie,Purple,5.5,2,11.0,Expired
+2025-12-09,Evening,Kimchi Kimbap,Blue,4.5,4,18.0,Damaged
+2026-01-12,Afternoon,Avocado,Green,3.5,2,7.0,Overproduction
+2025-12-28,Afternoon,Chicken Katsu Sushi Sandwich,Grey,7.5,1,7.5,Damaged
+2025-11-29,Evening,Salmon Dragon,Pink,6.5,3,19.5,Damaged
+2026-01-14,Morning,Tuna non-stop,Yellow,8.5,2,17.0,Expired
+2025-12-29,Evening,Veggie,Blue,4.5,4,18.0,Overproduction
+2025-11-28,Afternoon,Salmon top hits,Yellow,8.5,4,34.0,Expired
+2025-12-24,Evening,Strawberry Cheesecake,Purple,5.5,4,22.0,Damaged
+2026-01-15,Evening,Scallop roll,Pink,6.5,2,13.0,Damaged
+2026-01-05,Morning,Avocado,Green,3.5,2,7.0,Damaged
+2025-11-11,Evening,Strawberry Cheesecake,Purple,5.5,4,22.0,Expired
+2025-11-28,Morning,Strawberry Cheesecake,Purple,5.5,2,11.0,Overproduction
+2025-11-30,Afternoon,BBQ bulgogi roll,Purple,5.5,4,22.0,Damaged
+2025-12-02,Morning,Veggie,Blue,4.5,1,4.5,Overproduction
+2025-11-26,Evening,Nigiri n maki mix,Purple,5.5,4,22.0,Expired
+2025-11-29,Evening,Salmon,Blue,4.5,4,18.0,Overproduction
+2025-10-24,Morning,Chocolate mochi,Purple,5.5,1,5.5,Damaged
+2025-12-06,Morning,Kimchi Kimbap,Blue,4.5,1,4.5,Overproduction
+2026-01-02,Afternoon,Karaage kimbap,Orange,6.0,2,12.0,Expired
+2026-01-19,Evening,Raspberry puff,Pink,6.5,4,26.0,Damaged
+2025-11-24,Evening,Veggie,Blue,4.5,3,13.5,Damaged
+2026-01-03,Evening,Dorayaki Pancakes,Purple,5.5,2,11.0,Expired
+2025-12-07,Morning,Nigiri n maki mix,Purple,5.5,2,11.0,Overproduction
+2025-12-17,Morning,Nigiri n maki mix,Purple,5.5,1,5.5,Damaged
+2025-12-09,Evening,Monster Maki,Pink,6.5,5,32.5,Overproduction
+2026-01-11,Afternoon,Dorayaki Pancakes,Purple,5.5,2,11.0,Expired
+2026-01-05,Afternoon,Popcorn Prawn Roll,Pink,6.5,2,13.0,Damaged
+2025-11-19,Evening,Popcorn Prawn Roll,Pink,6.5,3,19.5,Expired
+2025-10-25,Evening,BBQ bulgogi roll,Purple,5.5,3,16.5,Damaged
+2025-11-11,Afternoon,BBQ bulgogi roll,Purple,5.5,3,16.5,Overproduction
+2025-11-18,Afternoon,Yasai,Purple,5.5,4,22.0,Expired
+2026-01-20,Morning,Veggie Volcano,Pink,6.5,1,6.5,Expired
+2025-12-17,Afternoon,Kaiso Seaweed Salad,Blue,4.5,3,13.5,Overproduction
+2025-12-21,Evening,Nigiri n maki mix,Purple,5.5,3,16.5,Overproduction
+2026-01-05,Morning,Onigiri,Purple,5.5,1,5.5,Damaged
+2025-11-07,Afternoon,Dorayaki Pancakes,Purple,5.5,1,5.5,Expired
+2026-01-06,Evening,Hoisin Duck,Orange,6.0,2,12.0,Expired
+2025-11-20,Evening,Raspberry puff,Pink,6.5,5,32.5,Overproduction
+2025-12-10,Afternoon,Kimchi Kimbap,Blue,4.5,4,18.0,Damaged
+2025-11-09,Evening,Monster Maki,Pink,6.5,3,19.5,Overproduction
+2025-10-26,Evening,Kaiso Seaweed Salad,Blue,4.5,5,22.5,Damaged
+2026-01-17,Morning,Scallop nigiri,Yellow,8.5,2,17.0,Expired
+2025-11-27,Morning,Hoisin Duck,Orange,6.0,2,12.0,Overproduction
+2025-11-27,Morning,Dynamite,Pink,6.5,2,13.0,Overproduction
+2025-12-13,Evening,Kaiso Seaweed Salad,Blue,4.5,2,9.0,Expired
+2025-12-19,Morning,Raspberry puff,Pink,6.5,2,13.0,Damaged
+2025-11-22,Evening,Avocado,Green,3.5,5,17.5,Overproduction
+2025-11-05,Evening,Miso brownie,Purple,5.5,5,27.5,Overproduction
+2026-01-11,Evening,Kimchi Chicken,Orange,6.0,3,18.0,Expired
+2025-11-22,Evening,Yasai,Purple,5.5,2,11.0,Expired
+2025-11-14,Morning,Crunchy California,Purple,5.5,2,11.0,Overproduction
+2025-11-06,Evening,Crunchy California,Purple,5.5,5,27.5,Overproduction
+2025-12-01,Afternoon,Mushroom kimbap,Purple,5.5,4,22.0,Damaged
+2026-01-01,Evening,YO!,Orange,6.0,3,18.0,Expired
+2025-10-24,Evening,Soft shell crab roll,Yellow,8.5,5,42.5,Overproduction
+2025-10-25,Evening,Raspberry puff,Pink,6.5,2,13.0,Overproduction
+2025-12-05,Evening,Nigiri n maki mix,Purple,5.5,2,11.0,Expired
+2026-01-12,Afternoon,Soft shell crab roll,Yellow,8.5,1,8.5,Expired
+2025-12-10,Evening,Scallop nigiri,Yellow,8.5,4,34.0,Overproduction
+2025-11-10,Morning,Monster Maki,Pink,6.5,2,13.0,Damaged
+2025-12-14,Evening,Tuna,Blue,4.5,5,22.5,Damaged
+2025-12-14,Afternoon,Raspberry puff,Pink,6.5,4,26.0,Overproduction
+2025-12-23,Evening,Miso brownie,Purple,5.5,3,16.5,Damaged
+2025-12-29,Afternoon,Cotton candy cheesecake,Pink,6.5,3,19.5,Damaged
+2026-01-15,Evening,Nigiri n maki mix,Purple,5.5,5,27.5,Overproduction
+2026-01-04,Afternoon,Yasai,Purple,5.5,1,5.5,Damaged
+2025-12-05,Evening,Nigiri,Purple,5.5,3,16.5,Expired
+2025-12-16,Morning,Tuna non-stop,Yellow,8.5,1,8.5,Damaged
+2025-12-18,Evening,Scallop roll,Pink,6.5,3,19.5,Expired
+2025-10-27,Afternoon,Avocado,Green,3.5,2,7.0,Overproduction
+2025-12-28,Afternoon,Cotton candy cheesecake,Pink,6.5,4,26.0,Overproduction
+2025-11-03,Afternoon,Dorayaki Pancakes,Purple,5.5,2,11.0,Damaged
+2026-01-01,Evening,Miso brownie,Purple,5.5,2,11.0,Expired
+2026-01-05,Evening,Chocolate mochi,Purple,5.5,5,27.5,Expired
+2026-01-17,Evening,Monster Maki,Pink,6.5,2,13.0,Expired
+2025-11-15,Evening,Monster Maki,Pink,6.5,4,26.0,Expired
+2025-11-05,Morning,Kimchi Chicken,Orange,6.0,2,12.0,Overproduction
+2025-12-19,Evening,Salmon,Blue,4.5,4,18.0,Damaged
+2025-11-05,Afternoon,Karaage kimbap,Orange,6.0,3,18.0,Overproduction
+2025-12-26,Afternoon,Tuna,Blue,4.5,1,4.5,Overproduction
+2025-12-10,Morning,Scallop roll,Pink,6.5,1,6.5,Damaged
+2025-12-18,Evening,Yasai,Purple,5.5,3,16.5,Damaged
+2025-12-24,Afternoon,Miso brownie,Purple,5.5,1,5.5,Overproduction
+2025-12-22,Evening,Avocado,Green,3.5,2,7.0,Damaged
+2025-11-21,Evening,Salmon,Blue,4.5,5,22.5,Damaged
+2025-12-20,Evening,Cotton candy cheesecake,Pink,6.5,5,32.5,Expired
+2025-12-21,Afternoon,Salmon Dragon,Pink,6.5,2,13.0,Damaged
+2026-01-03,Afternoon,Kimchi Kimbap,Blue,4.5,1,4.5,Overproduction
+2025-11-16,Evening,Scallop roll,Pink,6.5,2,13.0,Expired
+2026-01-16,Afternoon,Kimchi Chicken,Orange,6.0,3,18.0,Expired
+2026-01-10,Afternoon,Yasai,Purple,5.5,3,16.5,Expired
+2025-11-01,Morning,Hoisin Duck,Orange,6.0,1,6.0,Overproduction
+2026-01-22,Morning,Hoisin Duck,Orange,6.0,2,12.0,Overproduction
+2026-01-10,Evening,Soft shell crab roll,Yellow,8.5,5,42.5,Expired
+2025-11-20,Evening,Salmon top hits,Yellow,8.5,4,34.0,Overproduction
+2025-10-27,Evening,Spicy Chicken Katsu,Purple,5.5,3,16.5,Overproduction
+2025-11-05,Evening,Tuna,Blue,4.5,5,22.5,Expired
+2025-11-12,Afternoon,Crunchy California,Purple,5.5,4,22.0,Overproduction
+2025-12-29,Afternoon,Soft shell crab roll,Yellow,8.5,4,34.0,Damaged
+2025-10-25,Evening,Popcorn Prawn Roll,Pink,6.5,3,19.5,Overproduction
+2025-12-21,Afternoon,Cotton candy cheesecake,Pink,6.5,3,19.5,Overproduction
+2026-01-08,Morning,Onigiri,Purple,5.5,1,5.5,Expired
+2025-12-29,Afternoon,Veggie,Blue,4.5,4,18.0,Expired
+2025-12-25,Afternoon,Salmon Dragon,Pink,6.5,2,13.0,Overproduction
+2025-10-30,Evening,Nigiri,Purple,5.5,2,11.0,Damaged
+2025-11-30,Afternoon,Salmon top hits,Yellow,8.5,3,25.5,Expired
+2026-01-13,Evening,Salmon,Blue,4.5,5,22.5,Overproduction
+2025-10-24,Morning,Salmon Dragon,Pink,6.5,1,6.5,Damaged
+2025-11-03,Afternoon,Salmon,Blue,4.5,4,18.0,Damaged
+2025-11-29,Evening,Sesame cucumber,Green,3.5,4,14.0,Expired
+2026-01-07,Morning,Salmon Dragon,Pink,6.5,2,13.0,Overproduction
+2025-12-26,Evening,YO!,Orange,6.0,5,30.0,Damaged
+2025-12-25,Evening,Kimchi Chicken,Orange,6.0,2,12.0,Expired
+2025-12-28,Afternoon,Avocado,Green,3.5,2,7.0,Damaged
+2025-11-03,Evening,Kaiso Seaweed Salad,Blue,4.5,5,22.5,Expired
+2025-12-13,Evening,Yasai,Purple,5.5,2,11.0,Overproduction
+2025-12-07,Morning,Dynamite,Pink,6.5,1,6.5,Overproduction
+2025-12-04,Afternoon,BBQ bulgogi roll,Purple,5.5,2,11.0,Damaged
+2025-11-22,Morning,Strawberry Cheesecake,Purple,5.5,2,11.0,Overproduction
+2026-01-12,Evening,Mushroom kimbap,Purple,5.5,4,22.0,Overproduction
+2025-11-23,Afternoon,BBQ bulgogi roll,Purple,5.5,2,11.0,Overproduction
+2026-01-09,Evening,Onigiri,Purple,5.5,2,11.0,Overproduction
+2025-12-02,Afternoon,Kimchi Chicken,Orange,6.0,3,18.0,Overproduction
+2026-01-10,Evening,Scallop nigiri,Yellow,8.5,4,34.0,Overproduction
+2025-11-30,Evening,Kimchi Kimbap,Blue,4.5,4,18.0,Expired
+2025-12-28,Afternoon,Classic Edamame,Green,3.5,4,14.0,Overproduction
+2025-11-08,Afternoon,Veggie Volcano,Pink,6.5,4,26.0,Overproduction
+2026-01-11,Afternoon,Salmon top hits,Yellow,8.5,1,8.5,Overproduction
+2025-11-05,Evening,Kimchi Chicken,Orange,6.0,5,30.0,Overproduction
+2025-12-11,Afternoon,Veggie Volcano,Pink,6.5,2,13.0,Damaged
+2026-01-01,Evening,Hoisin Duck,Orange,6.0,2,12.0,Overproduction
+2025-11-16,Afternoon,Tuna,Blue,4.5,1,4.5,Damaged
+2026-01-06,Afternoon,Classic Edamame,Green,3.5,2,7.0,Damaged
+2025-12-17,Evening,Sesame cucumber,Green,3.5,5,17.5,Overproduction
+2025-11-18,Afternoon,Salmon top hits,Yellow,8.5,1,8.5,Expired
+2026-01-05,Morning,Tuna non-stop,Yellow,8.5,2,17.0,Expired
+2026-01-16,Evening,Avocado,Green,3.5,4,14.0,Overproduction
+2025-12-26,Evening,Scallop nigiri,Yellow,8.5,4,34.0,Overproduction
+2026-01-04,Afternoon,Soft shell crab roll,Yellow,8.5,1,8.5,Overproduction
+2025-11-29,Evening,Chicken Katsu Sushi Sandwich,Grey,7.5,3,22.5,Damaged
+2026-01-11,Evening,Soft shell crab roll,Yellow,8.5,5,42.5,Expired
+2025-11-25,Evening,Kimchi Chicken,Orange,6.0,3,18.0,Expired
+2025-10-26,Morning,Classic Edamame,Green,3.5,1,3.5,Overproduction
+2026-01-10,Morning,Tuna,Blue,4.5,2,9.0,Expired
+2025-12-28,Evening,Hoisin Duck,Orange,6.0,4,24.0,Damaged
+2025-12-17,Evening,Popcorn Prawn Roll,Pink,6.5,4,26.0,Damaged
+2026-01-17,Evening,Tuna non-stop,Yellow,8.5,5,42.5,Expired
+2025-11-17,Evening,Veggie Volcano,Pink,6.5,3,19.5,Damaged
+2025-10-31,Evening,BBQ bulgogi roll,Purple,5.5,3,16.5,Damaged
+2025-11-13,Afternoon,Tuna non-stop,Yellow,8.5,1,8.5,Overproduction
+2025-11-17,Evening,Veggie Volcano,Pink,6.5,3,19.5,Overproduction
+2026-01-07,Evening,Chocolate mochi,Purple,5.5,5,27.5,Damaged
+2026-01-14,Evening,Dynamite,Pink,6.5,3,19.5,Damaged
+2025-11-21,Evening,Spicy Chicken Katsu,Purple,5.5,2,11.0,Overproduction
+2025-12-14,Afternoon,Raspberry puff,Pink,6.5,3,19.5,Expired
+2025-12-18,Afternoon,Chicken Katsu Sushi Sandwich,Grey,7.5,3,22.5,Overproduction
